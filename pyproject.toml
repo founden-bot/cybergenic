@@ -1,0 +1,54 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cybergenic"
+description = "Rerun two analyses of the Cybergenic 2026 preprint, and check cancer cell lines against confirmed errors in DepMap and Cellosaurus records."
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+requires-python = ">=3.11"
+authors = [{name = "Cybergenic Research", email = "hello@cybergenic.im"}]
+keywords = ["cancer", "cell lines", "DepMap", "Cellosaurus", "reproducibility", "bioinformatics"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Science/Research",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Programming Language :: Python :: 3.15",
+    "Topic :: Scientific/Engineering :: Bio-Informatics",
+]
+dependencies = []
+dynamic = ["version"]
+
+[project.optional-dependencies]
+# pyarrow reads the Open Targets files (pseudoreplication); numpy and scipy run the
+# regressions (rb1-cks1b).
+reproduce = ["pyarrow>=17", "numpy>=1.26", "scipy>=1.11"]
+dev = ["pytest>=8"]
+
+[project.urls]
+Homepage = "https://cybergenic.im/preprints"
+Repository = "https://github.com/founden-bot/cybergenic"
+Changelog = "https://github.com/founden-bot/cybergenic/blob/main/CHANGELOG.md"
+Preprint = "https://doi.org/10.5281/zenodo.25427527"
+"Record corrections" = "https://doi.org/10.5281/zenodo.25490042"
+
+[project.scripts]
+cybergenic = "cybergenic.cli:main"
+
+[tool.setuptools.dynamic]
+version = {attr = "cybergenic.constants.__version__"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+cybergenic = ["data/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

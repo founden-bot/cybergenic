@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+title: "cybergenic: reproductions of the 2026 preprints and checks of cell line records"
+message: "Cite this software by version. The preprint and the record corrections are separate references below."
+type: software
+authors:
+  - name: "Cybergenic Research"
+    email: "hello@cybergenic.im"
+    website: "https://cybergenic.im"
+repository-code: "https://github.com/founden-bot/cybergenic"
+url: "https://cybergenic.im/preprints"
+license: Apache-2.0
+version: "2.0.0"
+date-released: "2026-12-24"
+references:
+  - type: report
+    title: "Preclinical Fidelity Failure Modes Across 17,916 Human Genes and 41 Single-Cell Tumour States: A 3-Axis Translational Atlas, In-Vivo MRD VHL Timing Liability for BCL-xL Degraders, and Open Reproducibility Audits"
+    doi: "10.5281/zenodo.25427527"
+    version: "2"
+    year: 2026
+    notes: "Corrected technical preprint, 19 December 2026"
+    authors:
+      - name: "Cybergenic Research"
+  - type: data
+    title: "Corrections to DepMap Public 26Q3 and Cellosaurus 57 cancer cell line records: 98 confirmed errors"
+    doi: "10.5281/zenodo.25490042"
+    year: 2026
+    version: "2026-12-21"
+    authors:
+      - name: "Cybergenic Research"

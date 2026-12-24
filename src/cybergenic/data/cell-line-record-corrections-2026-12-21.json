@@ -1,0 +1,2785 @@
+{
+ "experiment": "6b28ca1fd97ed80169d4c8c4",
+ "reported": "2026-12-21",
+ "releases": {
+  "DepMap": "DepMap Public 26Q3",
+  "Cellosaurus": "Cellosaurus 57"
+ },
+ "count": 98,
+ "corrections": [
+  {
+   "id": "c001",
+   "line": "BT360",
+   "slug": "bt360",
+   "depmap": "ACH-002809",
+   "rrid": "CVCL_E6FJ",
+   "owner": "DepMap",
+   "release": "DepMap Public 26Q3",
+   "field": "sex",
+   "recorded": "Female",
+   "corrected": "Male",
+   "evidence": "The line expresses all five Y-specific genes (DDX3Y, KDM5D, UTY, USP9Y, EIF1AY) and carries them in its whole-genome copy number; Cellosaurus, from the originating panel, records a male donor of 42. DepMap also gives the model no RRID; CVCL_E6FJ fits.",
+   "sources": [
+    {
+     "label": "Cellosaurus CVCL_E6FJ",
+     "href": "https://www.cellosaurus.org/CVCL_E6FJ",
+     "what": "male, age 42"
+    },
+    {
+     "label": "PMID 34610309",
+     "href": "https://pubmed.ncbi.nlm.nih.gov/34610309/",
+     "what": "originating panel"
+    },
+    {
+     "label": "DepMap 26Q3 data",
+     "href": null,
+     "what": "DepMap 26Q3 RNA and WGS copy number of Y genes"
+    }
+   ],
+   "reported": "2026-12-21",
+   "page": {
+    "sex": "Male"
+   }
+  },
+  {
+   "id": "c002",
+   "line": "TE-4",
+   "slug": "te-4",
+   "depmap": "ACH-000917",
+   "rrid": "CVCL_3337",
+   "owner": "DepMap",
+   "release": "DepMap Public 26Q3",
+   "field": "sex",
+   "recorded": "Male",
+   "corrected": "Female",
+   "evidence": "None of the five Y-specific genes is expressed in DepMap's own RNA of the line; the Y signal behind the Male label comes from RPS4Y1 and ZFY, which read their X-chromosome copies. Cellosaurus records a female donor.",
+   "sources": [
+    {
+     "label": "Cellosaurus CVCL_3337",
+     "href": "https://www.cellosaurus.org/CVCL_3337",
+     "what": "female"
+    },
+    {
+     "label": "DepMap 26Q3 data",
+     "href": null,
+     "what": "DepMap 26Q3 RNA: DDX3Y, KDM5D, UTY, USP9Y, EIF1AY silent"
+    }
+   ],
+   "reported": "2026-12-21",
+   "page": {
+    "sex": "Female"
+   }
+  },
+  {
+   "id": "c003",
+   "line": "SNB19",
+   "slug": null,
+   "depmap": "ACH-001198",
+   "rrid": "CVCL_0535",
+   "owner": "DepMap",
+   "release": "DepMap Public 26Q3",
+   "field": "age",
+   "recorded": "47",
+   "corrected": "75",
+   "evidence": "SNB-19 is a documented derivative of U-251 MG, so the donor is U-251 MG's: DepMap itself gives U-251 MG age 75 under the same patient, and Cellosaurus records 75.",
+   "sources": [
+    {
+     "label": "Cellosaurus CVCL_0535",
+     "href": "https://www.cellosaurus.org/CVCL_0535",
+     "what": "age 75, derived from U-251 MG"
+    },
+    {
+     "label": "Cellosaurus CVCL_0021",
+     "href": "https://www.cellosaurus.org/CVCL_0021",
+     "what": "U-251 MG"
+    }
+   ],
+   "reported": "2026-12-21",
+   "page": {
+    "age": 75
+   }
+  },
+  {
+   "id": "c004",
+   "line": "OC 316",
+   "slug": "oc-316",
+   "depmap": "ACH-001145",
+   "rrid": "CVCL_1618",
+   "owner": "DepMap",
+   "release": "DepMap Public 26Q3",
+   "field": "age",
+   "recorded": "60",
+   "corrected": "39",
+   "evidence": "OC 316 is a documented derivative of OC 314 from the same patient; DepMap gives OC 314 age 39 under that patient, and Cellosaurus records 39.",
+   "sources": [
+    {
+     "label": "Cellosaurus CVCL_1618",
+     "href": "https://www.cellosaurus.org/CVCL_1618",
+     "what": "age 39, derived from OC 314"
+    },
+    {
+     "label": "Cellosaurus CVCL_1616",
+     "href": "https://www.cellosaurus.org/CVCL_1616",
+     "what": "OC 314"
+    }
+   ],
+   "reported": "2026-12-21",
+   "page": {
+    "age": 39
+   }
+  },
+  {
+   "id": "c005",
+   "line": "JHU-028",
+   "slug": "jhu-028",
+   "depmap": "ACH-002337",
+   "rrid": "CVCL_5992",
+   "owner": "DepMap",
+   "release": "DepMap Public 26Q3",
+   "field": "age",
+   "recorded": "52",
+   "corrected": "58",
+   "evidence": "JHU-028 is a published derivative of A549, and DepMap links it to A549's patient; ATCC records the A549 donor as a 58-year-old man.",
+   "sources": [
+    {
+     "label": "PMID 21868764",
+     "href": "https://pubmed.ncbi.nlm.nih.gov/21868764/",
+     "what": "JHU-028 is an A549 derivative"
+    },
+    {
+     "label": "ATCC CCL-185 (A549)",
+     "href": "https://www.atcc.org/products/ccl-185",
+     "what": "donor 58-year-old male"
+    }
+   ],
+   "reported": "2026-12-21",
+   "page": {
+    "age": 58
+   }
+  },
+  {
+   "id": "c006",
+   "line": "SW 1990",
+   "slug": "sw1990",
+   "depmap": "ACH-000155",
+   "rrid": "CVCL_1723",
+   "owner": "DepMap",
+   "release": "DepMap Public 26Q3",
+   "field": "origin",
+   "recorded": "Primary (collection site: spleen)",
+   "corrected": "Metastatic (spleen)",
+   "evidence": "ATCC records the line as taken from a spleen metastasis of pancreatic adenocarcinoma; DepMap's own collection site is the spleen.",
+   "sources": [
+    {
+     "label": "ATCC CRL-2172",
+     "href": "https://www.atcc.org/products/crl-2172",
+     "what": "spleen metastasis"
+    }
+   ],
+   "reported": "2026-12-21",
+   "page": {
+    "origin": "Metastatic"
+   }
+  },
+  {
+   "id": "c007",
+   "line": "TR146",
+   "slug": "tr146",
+   "depmap": "ACH-001675",
+   "rrid": "CVCL_2736",
+   "owner": "DepMap",
+   "release": "DepMap Public 26Q3",
+   "field": "origin",
+   "recorded": "Primary (collection site: lymph_node)",
+   "corrected": "Metastatic (neck lymph node)",
+   "evidence": "The originating paper and ECACC describe a buccal carcinoma that had spread to a neck lymph node, the sampled site; DepMap's own collection site is a lymph node.",
+   "sources": [
+    {
+     "label": "PMID 2413234",
+     "href": "https://pubmed.ncbi.nlm.nih.gov/2413234/",
+     "what": "originating paper"
+    },
+    {
+     "label": "ECACC 10032305",
+     "href": null,
+     "what": "neck node metastasis"
+    }
+   ],
+   "reported": "2026-12-21",
+   "page": {
+    "origin": "Metastatic"
+   }
+  },
+  {
+   "id": "c008",
+   "line": "92-1",
+   "slug": "92-1-human-uveal-melanoma",
+   "depmap": "ACH-001441",
+   "rrid": "CVCL_8607",
+   "owner": "DepMap",
+   "release": "DepMap Public 26Q3",
+   "field": "origin",
+   "recorded": "Metastatic (collection site: uvea)",
+   "corrected": "Primary",
+   "evidence": "The originating paper and ECACC state the line was established from a primary uveal melanoma.",
+   "sources": [
+    {
+     "label": "PMID 7622289",
+     "href": "https://pubmed.ncbi.nlm.nih.gov/7622289/",
+     "what": "established from a primary uveal melanoma"
+    },
+    {
+     "label": "ECACC 13012458",
+     "href": null,
+     "what": ""
+    }
+   ],
+   "reported": "2026-12-21",
+   "page": {
+    "origin": "Primary"
+   }
+  },
+  {
+   "id": "c009",
+   "line": "LA-N-5",
+   "slug": "la-n-5",
+   "depmap": "ACH-002087",
+   "rrid": "CVCL_0389",
+   "owner": "DepMap",
+   "release": "DepMap Public 26Q3",
+   "field": "origin",
+   "recorded": "Primary (collection site: bone_marrow)",
+   "corrected": "Metastatic (bone marrow)",
+   "evidence": "DSMZ records the line as established from a bone marrow metastasis of neuroblastoma; DepMap's own collection site is bone marrow.",
+   "sources": [
+    {
+     "label": "DSMZ ACC-673",
+     "href": "https://www.dsmz.de/collection/catalogue/details/culture/ACC-673",
+     "what": "bone marrow metastasis"
+    }
+   ],
+   "reported": "2026-12-21",
+   "page": {
+    "origin": "Metastatic"
+   }
+  },
+  {
+   "id": "c010",
+   "line": "NCI-H748",
+   "slug": "nci-h748",
+   "depmap": "ACH-003071",
+   "rrid": "CVCL_1588",
+   "owner": "DepMap",
+   "release": "DepMap Public 26Q3",
+   "field": "origin",
+   "recorded": "Primary (collection site: lung)",
+   "corrected": "Metastatic (lymph node)",
+   "evidence": "ATCC records the sample as taken from a lymph node metastasis, not the lung.",
+   "sources": [
+    {
+     "label": "ATCC CRL-5841",
+     "href": "https://www.atcc.org/products/crl-5841",
+     "what": "metastatic site: lymph node"
+    }
+   ],
+   "reported": "2026-12-21",
+   "page": {
+    "origin": "Metastatic",
+    "site": "lymph node"
+   }
+  },
+  {
+   "id": "c011",
+   "line": "NCI-H774",
+   "slug": "nci-h774",
+   "depmap": "ACH-003061",
+   "rrid": "CVCL_1589",
+   "owner": "DepMap",
+   "release": "DepMap Public 26Q3",
+   "field": "origin",
+   "recorded": "Primary (collection site: lung)",
+   "corrected": "Metastatic (soft tissue)",
+   "evidence": "ATCC records the sample as taken from a soft-tissue metastasis, not the lung.",
+   "sources": [
+    {
+     "label": "ATCC CRL-5842",
+     "href": "https://www.atcc.org/products/crl-5842",
+     "what": "metastatic site: soft tissue"
+    }
+   ],
+   "reported": "2026-12-21",
+   "page": {
+    "origin": "Metastatic",
+    "site": "soft tissue"
+   }
+  },
+  {
+   "id": "c012",
+   "line": "ACC-3133",
+   "slug": "uacc-3133",
+   "depmap": "ACH-001683",
+   "rrid": "CVCL_B221",
+   "owner": "DepMap",
+   "release": "DepMap Public 26Q3",
+   "field": "origin",
+   "recorded": "Primary (collection site: breast)",
+   "corrected": "Metastatic (pleural effusion)",
+   "evidence": "ATCC records the line as from a breast carcinoma metastatic to the pleural fluid.",
+   "sources": [
+    {
+     "label": "ATCC CRL-2988",
+     "href": "https://www.atcc.org/products/crl-2988",
+     "what": "metastatic to the pleural fluid"
+    }
+   ],
+   "reported": "2026-12-21",
+   "page": {
+    "origin": "Metastatic",
+    "site": "pleural effusion"
+   }
+  },
+  {
+   "id": "c013",
+   "line": "MES-OV",
+   "slug": "mes-ov",
+   "depmap": "ACH-002486",
+   "rrid": "CVCL_CZ92",
+   "owner": "DepMap",
+   "release": "DepMap Public 26Q3",
+   "field": "origin",
+   "recorded": "Primary (collection site: ascites)",
+   "corrected": "Metastatic (ascites)",
+   "evidence": "ATCC records the line as from ascites and calls it a metastatic cell line; DepMap's own collection site is ascites.",
+   "sources": [
+    {
+     "label": "ATCC CRL-3272",
+     "href": "https://www.atcc.org/products/crl-3272",
+     "what": "ascites, 'this metastatic cell line'"
+    }
+   ],
+   "reported": "2026-12-21",
+   "page": {
+    "origin": "Metastatic"
+   }
+  },
+  {
+   "id": "c014",
+   "line": "NH-6",
+   "slug": "nh-6",
+   "depmap": "ACH-000203",
+   "rrid": "CVCL_1606",
+   "owner": "DepMap",
+   "release": "DepMap Public 26Q3",
+   "field": "origin",
+   "recorded": "Metastatic (collection site: autonomic_ganglia)",
+   "corrected": "Primary",
+   "evidence": "The originating paper states the line was derived from the primary tumour.",
+   "sources": [
+    {
+     "label": "PMID 2004381",
+     "href": "https://pubmed.ncbi.nlm.nih.gov/2004381/",
+     "what": "derived from the primary tumor"
+    }
+   ],
+   "reported": "2026-12-21",
+   "page": {
+    "origin": "Primary"
+   }
+  },
+  {
+   "id": "c015",
+   "line": "FTC-133",
+   "slug": "ftc-133",
+   "depmap": "ACH-000903",
+   "rrid": "CVCL_1219",
+   "owner": "DepMap",
+   "release": "DepMap Public 26Q3",
+   "field": "origin",
+   "recorded": "Metastatic (collection site: thyroid)",
+   "corrected": "Primary",
+   "evidence": "The originating paper states FTC-133 was derived from the patient's primary follicular thyroid tumour (its sister lines came from metastases).",
+   "sources": [
+    {
+     "label": "PMID 1384245",
+     "href": "https://pubmed.ncbi.nlm.nih.gov/1384245/",
+     "what": "FTC-133 from the primary tumour"
+    }
+   ],
+   "reported": "2026-12-21",
+   "page": {
+    "origin": "Primary"
+   }
+  },
+  {
+   "id": "c016",
+   "line": "PACADD-188",
+   "slug": "pacadd-188",
+   "depmap": "ACH-001382",
+   "rrid": "CVCL_M469",
+   "owner": "DepMap",
+   "release": "DepMap Public 26Q3",
+   "field": "origin",
+   "recorded": "Metastatic (collection site: pancreas)",
+   "corrected": "Primary",
+   "evidence": "DSMZ records the line as established from the pancreatic tumour itself, and DepMap's own collection site is the pancreas.",
+   "sources": [
+    {
+     "label": "DSMZ ACC-753",
+     "href": "https://www.dsmz.de/collection/catalogue/details/culture/ACC-753",
+     "what": "from the primary pancreatic lesion"
+    }
+   ],
+   "reported": "2026-12-21",
+   "page": {
+    "origin": "Primary"
+   }
+  },
+  {
+   "id": "c017",
+   "line": "T3M-4",
+   "slug": "t3m-4",
+   "depmap": "ACH-000085",
+   "rrid": "CVCL_4056",
+   "owner": "DepMap",
+   "release": "DepMap Public 26Q3",
+   "field": "origin",
+   "recorded": "Primary (collection site: lymph_node)",
+   "corrected": "Metastatic (lymph node)",
+   "evidence": "The originating paper states the tumour taken from metastatic lymph nodes was the initial source; DepMap's own collection site is a lymph node.",
+   "sources": [
+    {
+     "label": "PMID 6821838",
+     "href": "https://pubmed.ncbi.nlm.nih.gov/6821838/",
+     "what": "metastatic lymph nodes were the initial source"
+    }
+   ],
+   "reported": "2026-12-21",
+   "page": {
+    "origin": "Metastatic"
+   }
+  },
+  {
+   "id": "c018",
+   "line": "833KE",
+   "slug": "833k-e",
+   "depmap": "ACH-001440",
+   "rrid": "CVCL_2292",
+   "owner": "DepMap",
+   "release": "DepMap Public 26Q3",
+   "field": "origin",
+   "recorded": "Primary (collection site: abdomen)",
+   "corrected": "Metastatic",
+   "evidence": "The originating paper states the line was established from a metastasis of a testicular germ cell tumour.",
+   "sources": [
+    {
+     "label": "PMID 7388807",
+     "href": "https://pubmed.ncbi.nlm.nih.gov/7388807/",
+     "what": "established from a metastasis"
+    }
+   ],
+   "reported": "2026-12-21",
+   "page": {
+    "origin": "Metastatic"
+   }
+  },
+  {
+   "id": "c019",
+   "line": "Ty-82",
+   "slug": "ty-82",
+   "depmap": "ACH-001676",
+   "rrid": "CVCL_3220",
+   "owner": "DepMap",
+   "release": "DepMap Public 26Q3",
+   "field": "origin",
+   "recorded": "Primary (collection site: Thymus)",
+   "corrected": "Metastatic (pleural effusion)",
+   "evidence": "The originating paper established the line from the pleural effusion of a patient with thymic carcinoma.",
+   "sources": [
+    {
+     "label": "PMID 1730520",
+     "href": "https://pubmed.ncbi.nlm.nih.gov/1730520/",
+     "what": "established from the pleural effusion"
+    },
+    {
+     "label": "JCRB JCRB1330",
+     "href": null,
+     "what": ""
+    }
+   ],
+   "reported": "2026-12-21",
+   "page": {
+    "origin": "Metastatic",
+    "site": "pleural effusion"
+   }
+  },
+  {
+   "id": "c020",
+   "line": "A101D",
+   "slug": "a101d",
+   "depmap": "ACH-000008",
+   "rrid": "CVCL_1057",
+   "owner": "DepMap",
+   "release": "DepMap Public 26Q3",
+   "field": "origin",
+   "recorded": "Primary (collection site: skin)",
+   "corrected": "Metastatic (lymph node)",
+   "evidence": "ATCC records A101D and Hs 294T as isolated from the same donor tissue, a lymph node metastasis of melanoma; Cellosaurus also records a metastasis.",
+   "sources": [
+    {
+     "label": "ATCC HTB-140 (Hs 294T)",
+     "href": "https://www.atcc.org/products/htb-140",
+     "what": "same donor tissue as A101D; metastatic, lymph node"
+    },
+    {
+     "label": "Cellosaurus CVCL_1057",
+     "href": "https://www.cellosaurus.org/CVCL_1057",
+     "what": "metastatic"
+    }
+   ],
+   "reported": "2026-12-21",
+   "page": {
+    "origin": "Metastatic",
+    "site": "lymph node"
+   }
+  },
+  {
+   "id": "c021",
+   "line": "HSKTC",
+   "slug": "hskt-c",
+   "depmap": "ACH-002038",
+   "rrid": "CVCL_8234",
+   "owner": "DepMap",
+   "release": "DepMap Public 26Q3",
+   "field": "origin",
+   "recorded": "Primary (collection site: ovary)",
+   "corrected": "Metastatic (Krukenberg tumour of the ovary)",
+   "evidence": "The originating paper established the line from a Krukenberg tumour, a signet-ring adenocarcinoma that has spread to the ovary; Cellosaurus records a metastasis.",
+   "sources": [
+    {
+     "label": "PMID 2160890",
+     "href": "https://pubmed.ncbi.nlm.nih.gov/2160890/",
+     "what": "established from a Krukenberg tumor"
+    },
+    {
+     "label": "Cellosaurus CVCL_8234",
+     "href": "https://www.cellosaurus.org/CVCL_8234",
+     "what": "metastatic"
+    }
+   ],
+   "reported": "2026-12-21",
+   "page": {
+    "origin": "Metastatic"
+   }
+  },
+  {
+   "id": "c022",
+   "line": "SNU-1",
+   "slug": "snu-1",
+   "depmap": "ACH-000932",
+   "rrid": "CVCL_0099",
+   "owner": "DepMap",
+   "release": "DepMap Public 26Q3",
+   "field": "origin",
+   "recorded": "Metastatic (collection site: stomach)",
+   "corrected": "Primary",
+   "evidence": "ATCC records the line as derived from a primary carcinoma of the stomach, taken before treatment, and Cellosaurus records the stomach as the site; DepMap's own collection site is the stomach.",
+   "sources": [
+    {
+     "label": "ATCC CRL-5971",
+     "href": "https://www.atcc.org/products/crl-5971",
+     "what": "primary carcinoma of the stomach"
+    },
+    {
+     "label": "Cellosaurus CVCL_0099",
+     "href": "https://www.cellosaurus.org/CVCL_0099",
+     "what": "in situ, stomach"
+    }
+   ],
+   "reported": "2026-12-21",
+   "page": {
+    "origin": "Primary"
+   }
+  },
+  {
+   "id": "c023",
+   "line": "SU-CCS-1",
+   "slug": "su-ccs-1",
+   "depmap": "ACH-001667",
+   "rrid": "CVCL_B470",
+   "owner": "DepMap",
+   "release": "DepMap Public 26Q3",
+   "field": "origin",
+   "recorded": "Primary (collection site: pleural_effusion)",
+   "corrected": "Metastatic (pleural effusion)",
+   "evidence": "A clear cell sarcoma of soft tissue sampled from a pleural effusion, which ATCC's autopsy record describes among widespread metastases; Cellosaurus records a metastasis. DepMap's own collection site is the pleural effusion.",
+   "sources": [
+    {
+     "label": "ATCC CRL-2971",
+     "href": "https://www.atcc.org/products/crl-2971",
+     "what": "from the pleural effusion; extensive metastatic disease"
+    },
+    {
+     "label": "Cellosaurus CVCL_B470",
+     "href": "https://www.cellosaurus.org/CVCL_B470",
+     "what": "metastatic, pleural effusion"
+    }
+   ],
+   "reported": "2026-12-21",
+   "page": {
+    "origin": "Metastatic"
+   }
+  },
+  {
+   "id": "c024",
+   "line": "OZ",
+   "slug": "oz-human-cholangiocarcinoma",
+   "depmap": "ACH-001855",
+   "rrid": "CVCL_3118",
+   "owner": "DepMap",
+   "release": "DepMap Public 26Q3",
+   "field": "origin",
+   "recorded": "Primary (collection site: biliary_tract)",
+   "corrected": "Metastatic (ascites)",
+   "evidence": "The originating paper established this bile duct carcinoma line from an ascitic effusion, a site of spread; Cellosaurus records a metastasis.",
+   "sources": [
+    {
+     "label": "PMID 2889643",
+     "href": "https://pubmed.ncbi.nlm.nih.gov/2889643/",
+     "what": "established from ascitic effusion"
+    },
+    {
+     "label": "Cellosaurus CVCL_3118",
+     "href": "https://www.cellosaurus.org/CVCL_3118",
+     "what": "metastatic"
+    }
+   ],
+   "reported": "2026-12-21",
+   "page": {
+    "origin": "Metastatic",
+    "site": "ascites"
+   }
+  },
+  {
+   "id": "c025",
+   "line": "PEO6",
+   "slug": "peo6",
+   "depmap": "ACH-001633",
+   "rrid": "CVCL_2691",
+   "owner": "DepMap",
+   "release": "DepMap Public 26Q3",
+   "field": "origin",
+   "recorded": "Primary (collection site: ascites)",
+   "corrected": "Metastatic (ascites)",
+   "evidence": "The originating paper derived PEO6 from ascites at relapse; Cellosaurus records a metastasis, and DepMap codes other ovarian ascites lines (Hey-A8) as metastatic.",
+   "sources": [
+    {
+     "label": "PMID 19654294",
+     "href": "https://pubmed.ncbi.nlm.nih.gov/19654294/",
+     "what": "derived from ascites at relapse"
+    },
+    {
+     "label": "Cellosaurus CVCL_2691",
+     "href": "https://www.cellosaurus.org/CVCL_2691",
+     "what": "metastatic"
+    }
+   ],
+   "reported": "2026-12-21",
+   "page": {
+    "origin": "Metastatic"
+   }
+  },
+  {
+   "id": "c026",
+   "line": "SNU-2372",
+   "slug": "snu-2372",
+   "depmap": "ACH-001662",
+   "rrid": "CVCL_T041",
+   "owner": "DepMap",
+   "release": "DepMap Public 26Q3",
+   "field": "origin",
+   "recorded": "Primary (collection site: pleural_effusion)",
+   "corrected": "Metastatic (pleural effusion)",
+   "evidence": "The originating paper lists SNU-2372 among the series' pleural-effusion lines, and Cellosaurus records a metastasis from a pleural effusion; DepMap's own collection site is the pleural effusion.",
+   "sources": [
+    {
+     "label": "PMID 24141649",
+     "href": "https://pubmed.ncbi.nlm.nih.gov/24141649/",
+     "what": "originating paper"
+    },
+    {
+     "label": "Cellosaurus CVCL_T041",
+     "href": "https://www.cellosaurus.org/CVCL_T041",
+     "what": "metastatic, pleural effusion"
+    }
+   ],
+   "reported": "2026-12-21",
+   "page": {
+    "origin": "Metastatic"
+   }
+  },
+  {
+   "id": "c027",
+   "line": "HCSC-1",
+   "slug": "hcsc-1",
+   "depmap": "ACH-001516",
+   "rrid": "CVCL_2919",
+   "owner": "DepMap",
+   "release": "DepMap Public 26Q3",
+   "field": "origin",
+   "recorded": "Primary (collection site: ascites)",
+   "corrected": "Metastatic (ascites)",
+   "evidence": "JCRB and the originating report established this cervical carcinoma line from ascites, a site of spread; DepMap's own collection site is ascites.",
+   "sources": [
+    {
+     "label": "JCRB JCRB1205",
+     "href": null,
+     "what": "established from the ascites"
+    },
+    {
+     "label": "Cellosaurus CVCL_2919",
+     "href": "https://www.cellosaurus.org/CVCL_2919",
+     "what": ""
+    }
+   ],
+   "reported": "2026-12-21",
+   "page": {
+    "origin": "Metastatic"
+   }
+  },
+  {
+   "id": "c028",
+   "line": "HCC2935",
+   "slug": "hcc2935",
+   "depmap": "ACH-000150",
+   "rrid": "CVCL_1265",
+   "owner": "DepMap",
+   "release": "DepMap Public 26Q3",
+   "field": "origin",
+   "recorded": "Primary (collection site: pleural_effusion)",
+   "corrected": "Metastatic (pleural effusion)",
+   "evidence": "ATCC records the line as isolated from the pleural effusion of a patient with lung adenocarcinoma; a malignant pleural effusion is metastatic disease (M1a). DepMap's own collection site is the pleural effusion.",
+   "sources": [
+    {
+     "label": "ATCC CRL-2869",
+     "href": "https://www.atcc.org/products/crl-2869",
+     "what": "from the pleural effusion"
+    }
+   ],
+   "reported": "2026-12-21",
+   "page": {
+    "origin": "Metastatic"
+   }
+  },
+  {
+   "id": "c029",
+   "line": "SW579",
+   "slug": "sw579",
+   "depmap": "ACH-000163",
+   "rrid": "CVCL_3603",
+   "owner": "DepMap",
+   "release": "DepMap Public 26Q3",
+   "field": "ancestry",
+   "recorded": "asian",
+   "corrected": "White (European ancestry)",
+   "evidence": "ATCC records the donor as White, genome-wide ancestry is 97% European, and Cellosaurus records Caucasian.",
+   "sources": [
+    {
+     "label": "ATCC HTB-107",
+     "href": "https://www.atcc.org/products/htb-107",
+     "what": "ethnicity: White"
+    },
+    {
+     "label": "PMID 30894373",
+     "href": "https://pubmed.ncbi.nlm.nih.gov/30894373/",
+     "what": "genome-wide ancestry estimates (Dutil et al. 2019)"
+    },
+    {
+     "label": "Cellosaurus CVCL_3603",
+     "href": "https://www.cellosaurus.org/CVCL_3603",
+     "what": ""
+    }
+   ],
+   "reported": "2026-12-21",
+   "page": null
+  },
+  {
+   "id": "c030",
+   "line": "CGTH-W-1",
+   "slug": "cgth-w-1",
+   "depmap": "ACH-001023",
+   "rrid": "CVCL_1120",
+   "owner": "DepMap",
+   "release": "DepMap Public 26Q3",
+   "field": "ancestry",
+   "recorded": "asian",
+   "corrected": "White (European ancestry)",
+   "evidence": "DSMZ's STR typing shows CGTH-W-1 is SW579 (DepMap's own note agrees), so its donor is SW579's: White per ATCC, 97% European by genome-wide ancestry.",
+   "sources": [
+    {
+     "label": "DSMZ ACC-360",
+     "href": "https://www.dsmz.de/collection/catalogue/details/culture/ACC-360",
+     "what": "STR identical to SW579"
+    },
+    {
+     "label": "PMID 30894373",
+     "href": "https://pubmed.ncbi.nlm.nih.gov/30894373/",
+     "what": "genome-wide ancestry estimates (Dutil et al. 2019)"
+    }
+   ],
+   "reported": "2026-12-21",
+   "page": null
+  },
+  {
+   "id": "c031",
+   "line": "PSN1",
+   "slug": "psn1",
+   "depmap": "ACH-000320",
+   "rrid": "CVCL_1644",
+   "owner": "DepMap",
+   "release": "DepMap Public 26Q3",
+   "field": "ancestry",
+   "recorded": "caucasian",
+   "corrected": "East Asian",
+   "evidence": "Cellosaurus records a Japanese donor (the line was established in Tokyo), and genome-wide ancestry is 100% East Asian.",
+   "sources": [
+    {
+     "label": "Cellosaurus CVCL_1644",
+     "href": "https://www.cellosaurus.org/CVCL_1644",
+     "what": "population: Japanese"
+    },
+    {
+     "label": "PMID 30894373",
+     "href": "https://pubmed.ncbi.nlm.nih.gov/30894373/",
+     "what": "genome-wide ancestry estimates (Dutil et al. 2019)"
+    }
+   ],
+   "reported": "2026-12-21",
+   "page": null
+  },
+  {
+   "id": "c032",
+   "line": "GR-M",
+   "slug": "gr-m",
+   "depmap": "ACH-001072",
+   "rrid": "CVCL_2451",
+   "owner": "DepMap",
+   "release": "DepMap Public 26Q3",
+   "field": "ancestry",
+   "recorded": "caucasian",
+   "corrected": "East Asian",
+   "evidence": "GR-M is a derivative of PSN1 (DepMap's own note and Cellosaurus), so its donor is PSN1's: Japanese per Cellosaurus, about 99% East Asian by genome-wide ancestry.",
+   "sources": [
+    {
+     "label": "Cellosaurus CVCL_2451",
+     "href": "https://www.cellosaurus.org/CVCL_2451",
+     "what": "PSN1 derivative; population: Japanese"
+    },
+    {
+     "label": "PMID 30894373",
+     "href": "https://pubmed.ncbi.nlm.nih.gov/30894373/",
+     "what": "genome-wide ancestry estimates (Dutil et al. 2019)"
+    }
+   ],
+   "reported": "2026-12-21",
+   "page": null
+  },
+  {
+   "id": "c033",
+   "line": "8-MG-BA",
+   "slug": "8-mg-ba",
+   "depmap": "ACH-000137",
+   "rrid": "CVCL_1052",
+   "owner": "DepMap",
+   "release": "DepMap Public 26Q3",
+   "field": "ancestry",
+   "recorded": "black_or_african_american",
+   "corrected": "White (European ancestry)",
+   "evidence": "Cellosaurus records a Caucasian donor (the line was established in Bratislava), and genome-wide ancestry is 95% European, 0% African.",
+   "sources": [
+    {
+     "label": "Cellosaurus CVCL_1052",
+     "href": "https://www.cellosaurus.org/CVCL_1052",
+     "what": "population: Caucasian"
+    },
+    {
+     "label": "PMID 30894373",
+     "href": "https://pubmed.ncbi.nlm.nih.gov/30894373/",
+     "what": "genome-wide ancestry estimates (Dutil et al. 2019)"
+    }
+   ],
+   "reported": "2026-12-21",
+   "page": null
+  },
+  {
+   "id": "c034",
+   "line": "VMRC-RCZ",
+   "slug": "vmrc-rcz",
+   "depmap": "ACH-000171",
+   "rrid": "CVCL_1791",
+   "owner": "DepMap",
+   "release": "DepMap Public 26Q3",
+   "field": "ancestry",
+   "recorded": "asian",
+   "corrected": "White (European ancestry)",
+   "evidence": "Cellosaurus records a Caucasian donor (Virginia Mason, Seattle), and genome-wide ancestry is 96% European.",
+   "sources": [
+    {
+     "label": "Cellosaurus CVCL_1791",
+     "href": "https://www.cellosaurus.org/CVCL_1791",
+     "what": "population: Caucasian"
+    },
+    {
+     "label": "PMID 30894373",
+     "href": "https://pubmed.ncbi.nlm.nih.gov/30894373/",
+     "what": "genome-wide ancestry estimates (Dutil et al. 2019)"
+    }
+   ],
+   "reported": "2026-12-21",
+   "page": null
+  },
+  {
+   "id": "c035",
+   "line": "COLO 684",
+   "slug": "colo-684",
+   "depmap": "ACH-000864",
+   "rrid": "CVCL_1132",
+   "owner": "DepMap",
+   "release": "DepMap Public 26Q3",
+   "field": "ancestry",
+   "recorded": "black_or_african_american",
+   "corrected": "White (European ancestry)",
+   "evidence": "Cellosaurus records a Caucasian donor, and genome-wide ancestry is 98% European, 0% African.",
+   "sources": [
+    {
+     "label": "Cellosaurus CVCL_1132",
+     "href": "https://www.cellosaurus.org/CVCL_1132",
+     "what": "population: Caucasian"
+    },
+    {
+     "label": "PMID 30894373",
+     "href": "https://pubmed.ncbi.nlm.nih.gov/30894373/",
+     "what": "genome-wide ancestry estimates (Dutil et al. 2019)"
+    }
+   ],
+   "reported": "2026-12-21",
+   "page": null
+  },
+  {
+   "id": "c036",
+   "line": "COLO-704",
+   "slug": "colo-704",
+   "depmap": "ACH-001042",
+   "rrid": "CVCL_1994",
+   "owner": "DepMap",
+   "release": "DepMap Public 26Q3",
+   "field": "ancestry",
+   "recorded": "black_or_african_american",
+   "corrected": "White (European ancestry)",
+   "evidence": "COLO-704 is STR-identical to COLO 684 (the same donor); Cellosaurus records Caucasian and genome-wide ancestry is 98% European.",
+   "sources": [
+    {
+     "label": "Cellosaurus CVCL_1994",
+     "href": "https://www.cellosaurus.org/CVCL_1994",
+     "what": "population: Caucasian"
+    },
+    {
+     "label": "PMID 30894373",
+     "href": "https://pubmed.ncbi.nlm.nih.gov/30894373/",
+     "what": "genome-wide ancestry estimates (Dutil et al. 2019)"
+    }
+   ],
+   "reported": "2026-12-21",
+   "page": null
+  },
+  {
+   "id": "c037",
+   "line": "ES-2",
+   "slug": "es-2",
+   "depmap": "ACH-000906",
+   "rrid": "CVCL_3509",
+   "owner": "DepMap",
+   "release": "DepMap Public 26Q3",
+   "field": "ancestry",
+   "recorded": "black_or_african_american",
+   "corrected": "White (European ancestry)",
+   "evidence": "Cellosaurus records a Caucasian donor and flags the African-American origin as doubtful; genome-wide ancestry and mitochondrial DNA both show European descent.",
+   "sources": [
+    {
+     "label": "Cellosaurus CVCL_3509",
+     "href": "https://www.cellosaurus.org/CVCL_3509",
+     "what": "population: Caucasian; problematic note"
+    },
+    {
+     "label": "PMID 30894373",
+     "href": "https://pubmed.ncbi.nlm.nih.gov/30894373/",
+     "what": "genome-wide ancestry estimates (Dutil et al. 2019)"
+    },
+    {
+     "label": "PMID 25049276",
+     "href": "https://pubmed.ncbi.nlm.nih.gov/25049276/",
+     "what": "mitochondrial DNA"
+    }
+   ],
+   "reported": "2026-12-21",
+   "page": null
+  },
+  {
+   "id": "c038",
+   "line": "TASK1",
+   "slug": "task1",
+   "depmap": "ACH-001670",
+   "rrid": "CVCL_3177",
+   "owner": "DepMap",
+   "release": "DepMap Public 26Q3",
+   "field": "type",
+   "recorded": "CNS/Brain / Embryonal Tumor / Primitive Neuroectodermal Tumor",
+   "corrected": "Bone / Ewing Sarcoma (an Askin tumour of the chest wall)",
+   "evidence": "DepMap's own fusion calls carry EWSR1-FLI1 (236 reads) and its RNA shows the EWS-FLI1 target program in the range of Ewing sarcoma lines; Cellosaurus records an Askin tumour of the chest wall with EWSR1-FLI1.",
+   "sources": [
+    {
+     "label": "Cellosaurus CVCL_3177",
+     "href": "https://www.cellosaurus.org/CVCL_3177",
+     "what": "Askin tumor, EWSR1-FLI1"
+    },
+    {
+     "label": "PMID 9661044",
+     "href": "https://pubmed.ncbi.nlm.nih.gov/9661044/",
+     "what": ""
+    },
+    {
+     "label": "DepMap 26Q3 data",
+     "href": null,
+     "what": "DepMap fusion calls: EWSR1-FLI1, 236 reads"
+    }
+   ],
+   "reported": "2026-12-21",
+   "page": {
+    "detailed": "Ewing Sarcoma",
+    "disease": "Ewing Sarcoma",
+    "site": "chest wall"
+   }
+  },
+  {
+   "id": "c039",
+   "line": "CHLA-25",
+   "slug": "chla-25",
+   "depmap": "ACH-003653",
+   "rrid": "CVCL_M152",
+   "owner": "DepMap",
+   "release": "DepMap Public 26Q3",
+   "field": "type",
+   "recorded": "CNS/Brain / Embryonal Tumor / Primitive Neuroectodermal Tumor",
+   "corrected": "Bone / Ewing Sarcoma",
+   "evidence": "The line carries an EWSR1-ERG fusion, profiled in the Ewing sarcoma family genome study, and its RNA shows the EWS target program.",
+   "sources": [
+    {
+     "label": "Cellosaurus CVCL_M152",
+     "href": "https://www.cellosaurus.org/CVCL_M152",
+     "what": "EWSR1-ERG"
+    },
+    {
+     "label": "PMID 25010205",
+     "href": "https://pubmed.ncbi.nlm.nih.gov/25010205/",
+     "what": "Ewing sarcoma genome study"
+    },
+    {
+     "label": "PMID 36476851",
+     "href": "https://pubmed.ncbi.nlm.nih.gov/36476851/",
+     "what": ""
+    }
+   ],
+   "reported": "2026-12-21",
+   "page": {
+    "detailed": "Ewing Sarcoma",
+    "disease": "Ewing Sarcoma"
+   }
+  },
+  {
+   "id": "c040",
+   "line": "FU-RPNT-2",
+   "slug": "fu-rpnt-2",
+   "depmap": "ACH-002072",
+   "rrid": "CVCL_4838",
+   "owner": "DepMap",
+   "release": "DepMap Public 26Q3",
+   "field": "type",
+   "recorded": "CNS/Brain / Embryonal Tumor / Primitive Neuroectodermal Tumor",
+   "corrected": "Bone / Ewing Sarcoma (kidney primary)",
+   "evidence": "The originating paper established FU-RPNT-1 and FU-RPNT-2 from renal PNETs carrying t(11;22) and EWS-FLI1, the Ewing family; DepMap's own collection site is the kidney.",
+   "sources": [
+    {
+     "label": "PMID 9559290",
+     "href": "https://pubmed.ncbi.nlm.nih.gov/9559290/",
+     "what": "renal PNET with EWS/FLI-1"
+    },
+    {
+     "label": "Cellosaurus CVCL_4838",
+     "href": "https://www.cellosaurus.org/CVCL_4838",
+     "what": ""
+    }
+   ],
+   "reported": "2026-12-21",
+   "page": {
+    "detailed": "Ewing Sarcoma",
+    "disease": "Ewing Sarcoma"
+   }
+  },
+  {
+   "id": "c041",
+   "line": "A-204",
+   "slug": "a-204",
+   "depmap": "ACH-000201",
+   "rrid": "CVCL_1058",
+   "owner": "DepMap",
+   "release": "DepMap Public 26Q3",
+   "field": "type",
+   "recorded": "Kidney / Rhabdoid Cancer / Rhabdoid Cancer",
+   "corrected": "Soft Tissue / Extrarenal Rhabdoid Cancer",
+   "evidence": "ATCC and Cellosaurus give the primary as muscle of a one-year-old, not the kidney; the rhabdoid call fits (SMARCB1 truncated at allele fraction 0.95, no myogenic expression), so it belongs with the extrarenal rhabdoid lines.",
+   "sources": [
+    {
+     "label": "ATCC HTB-82",
+     "href": "https://www.atcc.org/products/htb-82",
+     "what": "muscle"
+    },
+    {
+     "label": "Cellosaurus CVCL_1058",
+     "href": "https://www.cellosaurus.org/CVCL_1058",
+     "what": ""
+    },
+    {
+     "label": "DepMap 26Q3 data",
+     "href": null,
+     "what": "DepMap: SMARCB1 p.Q182Afs*28 AF 0.95"
+    }
+   ],
+   "reported": "2026-12-21",
+   "page": {
+    "detailed": "Extrarenal Rhabdoid Cancer"
+   }
+  },
+  {
+   "id": "c042",
+   "line": "KYM-1",
+   "slug": "kym-1",
+   "depmap": "ACH-000607",
+   "rrid": "CVCL_3007",
+   "owner": "DepMap",
+   "release": "DepMap Public 26Q3",
+   "field": "type",
+   "recorded": "Kidney / Rhabdoid Cancer / Rhabdoid Cancer",
+   "corrected": "Soft Tissue / Extrarenal Rhabdoid Cancer (neck)",
+   "evidence": "The originating paper established KYM-1 from a neck tumour of a nine-month-old; SMARCB1 is homozygously deleted, and Uno et al. 2002 reclassified it as a malignant rhabdoid tumour. It is not a kidney tumour.",
+   "sources": [
+    {
+     "label": "PMID 3830265",
+     "href": "https://pubmed.ncbi.nlm.nih.gov/3830265/",
+     "what": "neck tumour"
+    },
+    {
+     "label": "PMID 11921280",
+     "href": "https://pubmed.ncbi.nlm.nih.gov/11921280/",
+     "what": "reclassified as malignant rhabdoid tumour"
+    }
+   ],
+   "reported": "2026-12-21",
+   "page": {
+    "detailed": "Extrarenal Rhabdoid Cancer"
+   }
+  },
+  {
+   "id": "c043",
+   "line": "BDCM",
+   "slug": "bdcm",
+   "depmap": "ACH-000080",
+   "rrid": "CVCL_4613",
+   "owner": "DepMap",
+   "release": "DepMap Public 26Q3",
+   "field": "type",
+   "recorded": "Myeloid / Acute Myeloid Leukemia / Acute Monoblastic/Monocytic Leukemia",
+   "corrected": "EBV-transformed B-lymphoblastoid line (not acute monocytic leukemia)",
+   "evidence": "ATCC describes an EBV-positive B lymphoblast line, the line's RNA is B-cell rather than monocytic, and the published characterisation agrees.",
+   "sources": [
+    {
+     "label": "ATCC CRL-2740",
+     "href": "https://www.atcc.org/products/crl-2740",
+     "what": "EBV+ B lymphoblast"
+    },
+    {
+     "label": "PMID 12437665",
+     "href": "https://pubmed.ncbi.nlm.nih.gov/12437665/",
+     "what": ""
+    },
+    {
+     "label": "DepMap 26Q3 data",
+     "href": null,
+     "what": "DepMap 26Q3 RNA: B-cell program"
+    }
+   ],
+   "reported": "2026-12-21",
+   "page": {
+    "detailed": "EBV-Transformed B-Lymphoblastoid",
+    "disease": "EBV B-lymphoblastoid (not cancer)",
+    "cancer": false
+   }
+  },
+  {
+   "id": "c044",
+   "line": "KE-97",
+   "slug": "ke-97",
+   "depmap": "ACH-000167",
+   "rrid": "CVCL_3386",
+   "owner": "DepMap",
+   "release": "DepMap Public 26Q3",
+   "field": "type",
+   "recorded": "Lymphoid / Mature B-Cell Neoplasms / Plasma Cell Myeloma",
+   "corrected": "EBV-transformed B-lymphoblastoid line (not plasma cell myeloma)",
+   "evidence": "DSMZ and a published study identify KE-97 as a B-lymphoblastoid line, and its RNA shows the lymphoblastoid pattern (MS4A1, FCER2, CD70, EBI3) rather than a myeloma program.",
+   "sources": [
+    {
+     "label": "PMID 30285677",
+     "href": "https://pubmed.ncbi.nlm.nih.gov/30285677/",
+     "what": ""
+    },
+    {
+     "label": "Cellosaurus CVCL_3386",
+     "href": "https://www.cellosaurus.org/CVCL_3386",
+     "what": ""
+    },
+    {
+     "label": "DepMap 26Q3 data",
+     "href": null,
+     "what": "DepMap 26Q3 RNA: lymphoblastoid program"
+    }
+   ],
+   "reported": "2026-12-21",
+   "page": {
+    "detailed": "EBV-Transformed B-Lymphoblastoid",
+    "disease": "EBV B-lymphoblastoid (not cancer)",
+    "cancer": false,
+    "site": null,
+    "origin": null
+   }
+  },
+  {
+   "id": "c045",
+   "line": "OCI-Ly13.2",
+   "slug": "oci-ly13-2",
+   "depmap": "ACH-001148",
+   "rrid": "CVCL_8797",
+   "owner": "DepMap",
+   "release": "DepMap Public 26Q3",
+   "field": "type",
+   "recorded": "Lymphoid / Mature B-Cell Neoplasms / Diffuse Large B-Cell Lymphoma, NOS",
+   "corrected": "Anaplastic Large-Cell Lymphoma, ALK negative (a T-cell lymphoma)",
+   "evidence": "The line's RNA is T-cell (CD3, CD2, LCK; no CD19 or MS4A1), and Cayrol et al. 2017 characterise OCI-Ly13.2 as ALK-negative anaplastic large cell lymphoma with STAT3 Y640F.",
+   "sources": [
+    {
+     "label": "PMID 28134252",
+     "href": "https://pubmed.ncbi.nlm.nih.gov/28134252/",
+     "what": "ALK-negative ALCL"
+    },
+    {
+     "label": "DepMap 26Q3 data",
+     "href": null,
+     "what": "DepMap 26Q3 RNA: T-cell program"
+    }
+   ],
+   "reported": "2026-12-21",
+   "page": {
+    "detailed": "Anaplastic Large-Cell Lymphoma ALK Negative",
+    "disease": "Mature T and NK Neoplasms"
+   }
+  },
+  {
+   "id": "c046",
+   "line": "OE-19",
+   "slug": "oe19",
+   "depmap": "ACH-000679",
+   "rrid": "CVCL_1622",
+   "owner": "DepMap",
+   "release": "DepMap Public 26Q3",
+   "field": "type",
+   "recorded": "Esophagus/Stomach / Esophageal Squamous Cell Carcinoma / Esophageal Squamous Cell Carcinoma",
+   "corrected": "Esophageal Adenocarcinoma",
+   "evidence": "ECACC and the originating paper describe an adenocarcinoma of the gastric cardia/oesophagus, and the line carries a high ERBB2 amplification typical of that type; it is not a squamous carcinoma.",
+   "sources": [
+    {
+     "label": "ECACC 96071721",
+     "href": null,
+     "what": "adenocarcinoma"
+    },
+    {
+     "label": "PMID 9010035",
+     "href": "https://pubmed.ncbi.nlm.nih.gov/9010035/",
+     "what": "originating paper"
+    },
+    {
+     "label": "DepMap 26Q3 data",
+     "href": null,
+     "what": "DepMap: ERBB2 copy number about 56"
+    }
+   ],
+   "reported": "2026-12-21",
+   "page": {
+    "detailed": "Esophageal Adenocarcinoma",
+    "disease": "Esophagogastric Adenocarcinoma"
+   }
+  },
+  {
+   "id": "c047",
+   "line": "SBC-5",
+   "slug": "sbc-5",
+   "depmap": "ACH-000670",
+   "rrid": "CVCL_1679",
+   "owner": "DepMap",
+   "release": "DepMap Public 26Q3",
+   "field": "type",
+   "recorded": "Lung / Lung Neuroendocrine Tumor / Small Cell Lung Cancer",
+   "corrected": "SMARCA4-deficient undifferentiated tumour (not small cell lung cancer)",
+   "evidence": "Ng et al. 2024 reclassified SBC-5 as a SMARCA4-deficient malignancy, and the line carries a homozygous SMARCA4 frameshift with no neuroendocrine program.",
+   "sources": [
+    {
+     "label": "PMID 38180245",
+     "href": "https://pubmed.ncbi.nlm.nih.gov/38180245/",
+     "what": "reclassification of SCLC-annotated lines (Ng et al. 2024)"
+    },
+    {
+     "label": "DepMap 26Q3 data",
+     "href": null,
+     "what": "DepMap: SMARCA4 A1245Lfs, AF 0.98"
+    }
+   ],
+   "reported": "2026-12-21",
+   "page": {
+    "detailed": "SMARCA4-deficient undifferentiated tumor",
+    "disease": "SMARCA4-deficient undifferentiated tumor"
+   }
+  },
+  {
+   "id": "c048",
+   "line": "NCI-H2286",
+   "slug": "nci-h2286",
+   "depmap": "ACH-000912",
+   "rrid": "CVCL_1545",
+   "owner": "DepMap",
+   "release": "DepMap Public 26Q3",
+   "field": "type",
+   "recorded": "Lung / Lung Neuroendocrine Tumor / Small Cell Lung Cancer",
+   "corrected": "Lung Adenocarcinoma (not small cell lung cancer)",
+   "evidence": "Ng et al. 2024 reclassified NCI-H2286 as an adenocarcinoma, and the line has no neuroendocrine program.",
+   "sources": [
+    {
+     "label": "PMID 38180245",
+     "href": "https://pubmed.ncbi.nlm.nih.gov/38180245/",
+     "what": "reclassification of SCLC-annotated lines (Ng et al. 2024)"
+    },
+    {
+     "label": "DepMap 26Q3 data",
+     "href": null,
+     "what": "DepMap 26Q3 RNA: no ASCL1/NEUROD1/INSM1"
+    }
+   ],
+   "reported": "2026-12-21",
+   "page": {
+    "detailed": "Lung Adenocarcinoma",
+    "disease": "Non-Small Cell Lung Cancer"
+   }
+  },
+  {
+   "id": "c049",
+   "line": "NCI-H196",
+   "slug": "nci-h196",
+   "depmap": "ACH-000752",
+   "rrid": "CVCL_1509",
+   "owner": "DepMap",
+   "release": "DepMap Public 26Q3",
+   "field": "type",
+   "recorded": "Lung / SMARCA4-deficient undifferentiated tumor / SMARCA4-deficient undifferentiated tumor",
+   "corrected": "Sarcomatoid lung carcinoma, SMARCA4-proficient",
+   "evidence": "Ng et al. 2024 found NCI-H196 SMARCA4-proficient (a sarcomatoid carcinoma), and the line expresses wild-type SMARCA4, so the SMARCA4-deficient label does not fit.",
+   "sources": [
+    {
+     "label": "PMID 38180245",
+     "href": "https://pubmed.ncbi.nlm.nih.gov/38180245/",
+     "what": "reclassification of SCLC-annotated lines (Ng et al. 2024)"
+    },
+    {
+     "label": "DepMap 26Q3 data",
+     "href": null,
+     "what": "DepMap 26Q3: SMARCA4 wild-type, expressed"
+    }
+   ],
+   "reported": "2026-12-21",
+   "page": {
+    "detailed": "Sarcomatoid Carcinoma of the Lung",
+    "disease": "Non-Small Cell Lung Cancer"
+   }
+  },
+  {
+   "id": "c050",
+   "line": "HCC1500",
+   "slug": "hcc1500",
+   "depmap": "ACH-000349",
+   "rrid": "CVCL_1254",
+   "owner": "DepMap",
+   "release": "DepMap Public 26Q3",
+   "field": "type",
+   "recorded": "Breast / Breast Ductal Carcinoma In Situ / Breast Ductal Carcinoma In Situ",
+   "corrected": "Breast Invasive Ductal Carcinoma (not ductal carcinoma in situ)",
+   "evidence": "ATCC records the source tumour as an invasive ductal carcinoma of stage IIB to IIIA; an in situ carcinoma has not invaded.",
+   "sources": [
+    {
+     "label": "ATCC CRL-2329",
+     "href": "https://www.atcc.org/products/crl-2329",
+     "what": "invasive ductal carcinoma"
+    }
+   ],
+   "reported": "2026-12-21",
+   "page": {
+    "detailed": "Breast Invasive Ductal Carcinoma",
+    "disease": "Invasive Breast Carcinoma"
+   }
+  },
+  {
+   "id": "c051",
+   "line": "HCC1806",
+   "slug": "hcc1806",
+   "depmap": "ACH-000624",
+   "rrid": "CVCL_1258",
+   "owner": "DepMap",
+   "release": "DepMap Public 26Q3",
+   "field": "type",
+   "recorded": "Breast / Breast Ductal Carcinoma In Situ / Breast Ductal Carcinoma In Situ",
+   "corrected": "Breast Invasive Ductal Carcinoma (not ductal carcinoma in situ)",
+   "evidence": "ATCC records the source tumour as an invasive ductal carcinoma of stage IIB to IIIA; an in situ carcinoma has not invaded.",
+   "sources": [
+    {
+     "label": "ATCC CRL-2335",
+     "href": "https://www.atcc.org/products/crl-2335",
+     "what": "invasive ductal carcinoma"
+    }
+   ],
+   "reported": "2026-12-21",
+   "page": {
+    "detailed": "Breast Invasive Ductal Carcinoma",
+    "disease": "Invasive Breast Carcinoma"
+   }
+  },
+  {
+   "id": "c052",
+   "line": "HCC202",
+   "slug": "hcc202",
+   "depmap": "ACH-000725",
+   "rrid": "CVCL_2062",
+   "owner": "DepMap",
+   "release": "DepMap Public 26Q3",
+   "field": "type",
+   "recorded": "Breast / Breast Ductal Carcinoma In Situ / Breast Ductal Carcinoma In Situ",
+   "corrected": "Breast Invasive Ductal Carcinoma (not ductal carcinoma in situ)",
+   "evidence": "ATCC records the source tumour as an invasive ductal carcinoma of stage IIB to IIIA; an in situ carcinoma has not invaded.",
+   "sources": [
+    {
+     "label": "ATCC CRL-2316",
+     "href": "https://www.atcc.org/products/crl-2316",
+     "what": "invasive ductal carcinoma"
+    }
+   ],
+   "reported": "2026-12-21",
+   "page": {
+    "detailed": "Breast Invasive Ductal Carcinoma",
+    "disease": "Invasive Breast Carcinoma"
+   }
+  },
+  {
+   "id": "c053",
+   "line": "HCC2218",
+   "slug": "hcc2218",
+   "depmap": "ACH-000755",
+   "rrid": "CVCL_1263",
+   "owner": "DepMap",
+   "release": "DepMap Public 26Q3",
+   "field": "type",
+   "recorded": "Breast / Breast Ductal Carcinoma In Situ / Breast Ductal Carcinoma In Situ",
+   "corrected": "Breast Invasive Ductal Carcinoma (not ductal carcinoma in situ)",
+   "evidence": "ATCC records the source tumour as an invasive ductal carcinoma of stage IIB to IIIA; an in situ carcinoma has not invaded.",
+   "sources": [
+    {
+     "label": "ATCC CRL-2343",
+     "href": "https://www.atcc.org/products/crl-2343",
+     "what": "invasive ductal carcinoma"
+    }
+   ],
+   "reported": "2026-12-21",
+   "page": {
+    "detailed": "Breast Invasive Ductal Carcinoma",
+    "disease": "Invasive Breast Carcinoma"
+   }
+  },
+  {
+   "id": "c054",
+   "line": "UACC-812",
+   "slug": "uacc-812",
+   "depmap": "ACH-000568",
+   "rrid": "CVCL_1781",
+   "owner": "DepMap",
+   "release": "DepMap Public 26Q3",
+   "field": "type",
+   "recorded": "Breast / Invasive Breast Carcinoma / Breast Invasive Lobular Carcinoma",
+   "corrected": "Breast Invasive Ductal Carcinoma (not lobular)",
+   "evidence": "ATCC records a ductal carcinoma, and the line expresses E-cadherin (CDH1) with no truncation, which a lobular carcinoma typically loses.",
+   "sources": [
+    {
+     "label": "ATCC CRL-1897",
+     "href": "https://www.atcc.org/products/crl-1897",
+     "what": "ductal carcinoma"
+    },
+    {
+     "label": "DepMap 26Q3 data",
+     "href": null,
+     "what": "DepMap 26Q3: CDH1 expressed, no truncation"
+    }
+   ],
+   "reported": "2026-12-21",
+   "page": {
+    "detailed": "Breast Invasive Ductal Carcinoma"
+   }
+  },
+  {
+   "id": "c055",
+   "line": "UACC-893",
+   "slug": "uacc-893",
+   "depmap": "ACH-000554",
+   "rrid": "CVCL_1782",
+   "owner": "DepMap",
+   "release": "DepMap Public 26Q3",
+   "field": "type",
+   "recorded": "Breast / Invasive Breast Carcinoma / Breast Invasive Lobular Carcinoma",
+   "corrected": "Breast Invasive Ductal Carcinoma (not lobular)",
+   "evidence": "ATCC records a ductal carcinoma, and the line expresses E-cadherin (CDH1) with no truncation, which a lobular carcinoma typically loses.",
+   "sources": [
+    {
+     "label": "ATCC CRL-1902",
+     "href": "https://www.atcc.org/products/crl-1902",
+     "what": "ductal carcinoma"
+    },
+    {
+     "label": "DepMap 26Q3 data",
+     "href": null,
+     "what": "DepMap 26Q3: CDH1 expressed, no truncation"
+    }
+   ],
+   "reported": "2026-12-21",
+   "page": {
+    "detailed": "Breast Invasive Ductal Carcinoma"
+   }
+  },
+  {
+   "id": "c056",
+   "line": "HS-Sch-2",
+   "slug": "hs-sch-2",
+   "depmap": "ACH-002066",
+   "rrid": "CVCL_8718",
+   "owner": "DepMap",
+   "release": "DepMap Public 26Q3",
+   "field": "type",
+   "recorded": "Peripheral Nervous System / Nerve Sheath Tumor / Malignant Peripheral Nerve Sheath Tumor",
+   "corrected": "Desmoplastic Melanoma (not MPNST)",
+   "evidence": "Magallon-Lorenz et al. 2023 reclassify HS-Sch-2 as a desmoplastic melanoma, and the line expresses the melanocytic genes SOX10 and PMEL.",
+   "sources": [
+    {
+     "label": "PMID 36818284",
+     "href": "https://pubmed.ncbi.nlm.nih.gov/36818284/",
+     "what": "reclassified as desmoplastic melanoma"
+    },
+    {
+     "label": "DepMap 26Q3 data",
+     "href": null,
+     "what": "DepMap 26Q3 RNA: SOX10, PMEL"
+    }
+   ],
+   "reported": "2026-12-21",
+   "page": {
+    "detailed": "Desmoplastic Melanoma",
+    "disease": "Melanoma",
+    "site": null
+   }
+  },
+  {
+   "id": "c057",
+   "line": "STS26T",
+   "slug": "sts-26t",
+   "depmap": "ACH-002695",
+   "rrid": "CVCL_8917",
+   "owner": "DepMap",
+   "release": "DepMap Public 26Q3",
+   "field": "type",
+   "recorded": "Peripheral Nervous System / Nerve Sheath Tumor / Malignant Peripheral Nerve Sheath Tumor",
+   "corrected": "Melanoma (not MPNST)",
+   "evidence": "Magallon-Lorenz et al. 2023 reclassify STS-26T as a melanoma, and the line carries BRAF V600E.",
+   "sources": [
+    {
+     "label": "PMID 36818284",
+     "href": "https://pubmed.ncbi.nlm.nih.gov/36818284/",
+     "what": "reclassified as melanoma"
+    },
+    {
+     "label": "DepMap 26Q3 data",
+     "href": null,
+     "what": "DepMap: BRAF V600E"
+    }
+   ],
+   "reported": "2026-12-21",
+   "page": {
+    "detailed": "Melanoma",
+    "disease": "Melanoma"
+   }
+  },
+  {
+   "id": "c058",
+   "line": "ACN",
+   "slug": "acn",
+   "depmap": "ACH-002389",
+   "rrid": "CVCL_1068",
+   "owner": "DepMap",
+   "release": "DepMap Public 26Q3",
+   "field": "type",
+   "recorded": "Peripheral Nervous System / Neuroblastoma / Neuroblastoma",
+   "corrected": "Melanoma (not neuroblastoma)",
+   "evidence": "ACN and the melanoma line LN-464 are the same individual: Cellosaurus finds it by STR, and in DepMap's own calls they share 185 of ACN's 266 private somatic variants. ACN carries BRAF V600E.",
+   "sources": [
+    {
+     "label": "Cellosaurus CVCL_1068",
+     "href": "https://www.cellosaurus.org/CVCL_1068",
+     "what": "same individual as LN-464 by STR"
+    },
+    {
+     "label": "DepMap 26Q3 data",
+     "href": null,
+     "what": "DepMap 26Q3: 185 shared private variants with LN-464; BRAF V600E"
+    }
+   ],
+   "reported": "2026-12-21",
+   "page": {
+    "detailed": "Melanoma",
+    "disease": "Melanoma",
+    "sex": null,
+    "age": null,
+    "site": null,
+    "origin": null
+   }
+  },
+  {
+   "id": "c059",
+   "line": "HCC-56",
+   "slug": "hcc-56",
+   "depmap": "ACH-000467",
+   "rrid": "CVCL_2917",
+   "owner": "DepMap",
+   "release": "DepMap Public 26Q3",
+   "field": "type",
+   "recorded": "Bowel / Colorectal Adenocarcinoma / Colon Adenocarcinoma",
+   "corrected": "Stomach Adenocarcinoma (a derivative of HSC-57)",
+   "evidence": "JCRB shows HCC-56 is a derivative of HSC-57, a gastric tubular adenocarcinoma, and Cellosaurus now records it that way.",
+   "sources": [
+    {
+     "label": "JCRB JCRB1037",
+     "href": null,
+     "what": "derivative of HSC-57"
+    },
+    {
+     "label": "Cellosaurus CVCL_2917",
+     "href": "https://www.cellosaurus.org/CVCL_2917",
+     "what": ""
+    }
+   ],
+   "reported": "2026-12-21",
+   "page": {
+    "detailed": "Tubular Stomach Adenocarcinoma",
+    "disease": "Esophagogastric Adenocarcinoma",
+    "site": null,
+    "origin": null
+   }
+  },
+  {
+   "id": "c060",
+   "line": "SW982",
+   "slug": "sw982",
+   "depmap": "ACH-001274",
+   "rrid": "CVCL_1734",
+   "owner": "DepMap",
+   "release": "DepMap Public 26Q3",
+   "field": "type",
+   "recorded": "Soft Tissue / Synovial Sarcoma / Synovial Sarcoma",
+   "corrected": "Sarcoma without the SS18-SSX fusion (not a synovial sarcoma)",
+   "evidence": "Synovial sarcoma is defined by an SS18-SSX fusion; DepMap's fusion calls show none for SW982, and Cellosaurus notes that the line lacks the translocation.",
+   "sources": [
+    {
+     "label": "Cellosaurus CVCL_1734",
+     "href": "https://www.cellosaurus.org/CVCL_1734",
+     "what": "lacks the translocation"
+    },
+    {
+     "label": "DepMap 26Q3 data",
+     "href": null,
+     "what": "DepMap fusion calls: no SS18-SSX"
+    }
+   ],
+   "reported": "2026-12-21",
+   "page": {
+    "detailed": "Soft Tissue Sarcoma, not synovial (no SS18-SSX fusion)",
+    "disease": "Soft Tissue Sarcoma"
+   }
+  },
+  {
+   "id": "c061",
+   "line": "U-118 MG",
+   "slug": "u-118mg",
+   "depmap": "ACH-000040",
+   "rrid": "CVCL_0633",
+   "owner": "DepMap",
+   "release": "DepMap Public 26Q3",
+   "field": "subtype",
+   "recorded": "CNS/Brain / Adult-Type Diffuse Glioma / Astrocytoma, IDH-Mutant",
+   "corrected": "IDH-wildtype diffuse glioma (not Astrocytoma, IDH-Mutant)",
+   "evidence": "Published IDH1 sequencing found no mutation, and DepMap's calls carry no IDH1 R132 or IDH2 R140/R172 variant; DepMap files its sister line U-138 MG as glioblastoma, IDH-wildtype.",
+   "sources": [
+    {
+     "label": "PMID 19435942",
+     "href": "https://pubmed.ncbi.nlm.nih.gov/19435942/",
+     "what": "IDH1 sequencing of glioma lines (Ichimura et al. 2009)"
+    },
+    {
+     "label": "DepMap 26Q3 data",
+     "href": null,
+     "what": "DepMap 26Q3: no IDH1/IDH2 hotspot"
+    }
+   ],
+   "reported": "2026-12-21",
+   "page": {
+    "detailed": "Adult-Type Diffuse Glioma, IDH-Wildtype"
+   }
+  },
+  {
+   "id": "c062",
+   "line": "1321N1",
+   "slug": null,
+   "depmap": "ACH-001000",
+   "rrid": "CVCL_0110",
+   "owner": "DepMap",
+   "release": "DepMap Public 26Q3",
+   "field": "subtype",
+   "recorded": "CNS/Brain / Adult-Type Diffuse Glioma / Astrocytoma, IDH-Mutant",
+   "corrected": "IDH-wildtype diffuse glioma (not Astrocytoma, IDH-Mutant)",
+   "evidence": "1321N1 is a derivative of U-118 MG, which published sequencing found IDH1-wildtype; DepMap's calls carry no IDH1 or IDH2 hotspot.",
+   "sources": [
+    {
+     "label": "PMID 19435942",
+     "href": "https://pubmed.ncbi.nlm.nih.gov/19435942/",
+     "what": "IDH1 sequencing of glioma lines (Ichimura et al. 2009)"
+    },
+    {
+     "label": "Cellosaurus CVCL_0110",
+     "href": "https://www.cellosaurus.org/CVCL_0110",
+     "what": "derived from U-118 MG"
+    },
+    {
+     "label": "DepMap 26Q3 data",
+     "href": null,
+     "what": "DepMap 26Q3: no IDH1/IDH2 hotspot"
+    }
+   ],
+   "reported": "2026-12-21",
+   "page": {
+    "detailed": "Adult-Type Diffuse Glioma, IDH-Wildtype"
+   }
+  },
+  {
+   "id": "c063",
+   "line": "U-251 MG",
+   "slug": "u-251mg",
+   "depmap": "ACH-000232",
+   "rrid": "CVCL_0021",
+   "owner": "DepMap",
+   "release": "DepMap Public 26Q3",
+   "field": "subtype",
+   "recorded": "CNS/Brain / Adult-Type Diffuse Glioma / Astrocytoma, IDH-Mutant",
+   "corrected": "IDH-wildtype diffuse glioma (not Astrocytoma, IDH-Mutant)",
+   "evidence": "Published IDH1 sequencing found no mutation, and DepMap's calls carry no IDH1 or IDH2 hotspot.",
+   "sources": [
+    {
+     "label": "PMID 19435942",
+     "href": "https://pubmed.ncbi.nlm.nih.gov/19435942/",
+     "what": "IDH1 sequencing of glioma lines (Ichimura et al. 2009)"
+    },
+    {
+     "label": "DepMap 26Q3 data",
+     "href": null,
+     "what": "DepMap 26Q3: no IDH1/IDH2 hotspot"
+    }
+   ],
+   "reported": "2026-12-21",
+   "page": {
+    "detailed": "Adult-Type Diffuse Glioma, IDH-Wildtype"
+   }
+  },
+  {
+   "id": "c064",
+   "line": "U-251 MG DM",
+   "slug": null,
+   "depmap": "ACH-001172",
+   "rrid": null,
+   "owner": "DepMap",
+   "release": "DepMap Public 26Q3",
+   "field": "subtype",
+   "recorded": "CNS/Brain / Adult-Type Diffuse Glioma / Astrocytoma, IDH-Mutant",
+   "corrected": "IDH-wildtype diffuse glioma (not Astrocytoma, IDH-Mutant)",
+   "evidence": "A derivative of U-251 MG, which published sequencing found IDH1-wildtype; DepMap's calls carry no IDH1 or IDH2 hotspot.",
+   "sources": [
+    {
+     "label": "PMID 19435942",
+     "href": "https://pubmed.ncbi.nlm.nih.gov/19435942/",
+     "what": "IDH1 sequencing of glioma lines (Ichimura et al. 2009)"
+    },
+    {
+     "label": "DepMap 26Q3 data",
+     "href": null,
+     "what": "DepMap 26Q3: no IDH1/IDH2 hotspot"
+    }
+   ],
+   "reported": "2026-12-21",
+   "page": {
+    "detailed": "Adult-Type Diffuse Glioma, IDH-Wildtype"
+   }
+  },
+  {
+   "id": "c065",
+   "line": "SNB19",
+   "slug": null,
+   "depmap": "ACH-001198",
+   "rrid": "CVCL_0535",
+   "owner": "DepMap",
+   "release": "DepMap Public 26Q3",
+   "field": "subtype",
+   "recorded": "CNS/Brain / Adult-Type Diffuse Glioma / Astrocytoma, IDH-Mutant",
+   "corrected": "IDH-wildtype diffuse glioma (not Astrocytoma, IDH-Mutant)",
+   "evidence": "A documented derivative of U-251 MG, which published sequencing found IDH1-wildtype; DepMap's calls carry no IDH1 or IDH2 hotspot.",
+   "sources": [
+    {
+     "label": "PMID 19435942",
+     "href": "https://pubmed.ncbi.nlm.nih.gov/19435942/",
+     "what": "IDH1 sequencing of glioma lines (Ichimura et al. 2009)"
+    },
+    {
+     "label": "Cellosaurus CVCL_0535",
+     "href": "https://www.cellosaurus.org/CVCL_0535",
+     "what": "derived from U-251 MG"
+    },
+    {
+     "label": "DepMap 26Q3 data",
+     "href": null,
+     "what": "DepMap 26Q3: no IDH1/IDH2 hotspot"
+    }
+   ],
+   "reported": "2026-12-21",
+   "page": {
+    "detailed": "Adult-Type Diffuse Glioma, IDH-Wildtype"
+   }
+  },
+  {
+   "id": "c066",
+   "line": "U-178",
+   "slug": "u-178mg",
+   "depmap": "ACH-000208",
+   "rrid": "CVCL_A758",
+   "owner": "DepMap",
+   "release": "DepMap Public 26Q3",
+   "field": "subtype",
+   "recorded": "CNS/Brain / Adult-Type Diffuse Glioma / Astrocytoma, IDH-Mutant",
+   "corrected": "IDH-wildtype diffuse glioma (not Astrocytoma, IDH-Mutant)",
+   "evidence": "Published IDH1 sequencing found no mutation, and DepMap's calls carry no IDH1 or IDH2 hotspot.",
+   "sources": [
+    {
+     "label": "PMID 19435942",
+     "href": "https://pubmed.ncbi.nlm.nih.gov/19435942/",
+     "what": "IDH1 sequencing of glioma lines (Ichimura et al. 2009)"
+    },
+    {
+     "label": "DepMap 26Q3 data",
+     "href": null,
+     "what": "DepMap 26Q3: no IDH1/IDH2 hotspot"
+    }
+   ],
+   "reported": "2026-12-21",
+   "page": {
+    "detailed": "Adult-Type Diffuse Glioma, IDH-Wildtype"
+   }
+  },
+  {
+   "id": "c067",
+   "line": "CCF-STTG1",
+   "slug": "ccf-sttg1",
+   "depmap": "ACH-000329",
+   "rrid": "CVCL_1118",
+   "owner": "DepMap",
+   "release": "DepMap Public 26Q3",
+   "field": "subtype",
+   "recorded": "CNS/Brain / Adult-Type Diffuse Glioma / Astrocytoma, IDH-Mutant",
+   "corrected": "IDH-wildtype diffuse glioma (not Astrocytoma, IDH-Mutant)",
+   "evidence": "Published IDH1 sequencing found no mutation, and DepMap's calls carry no IDH1 or IDH2 hotspot.",
+   "sources": [
+    {
+     "label": "PMID 19435942",
+     "href": "https://pubmed.ncbi.nlm.nih.gov/19435942/",
+     "what": "IDH1 sequencing of glioma lines (Ichimura et al. 2009)"
+    },
+    {
+     "label": "DepMap 26Q3 data",
+     "href": null,
+     "what": "DepMap 26Q3: no IDH1/IDH2 hotspot"
+    }
+   ],
+   "reported": "2026-12-21",
+   "page": {
+    "detailed": "Adult-Type Diffuse Glioma, IDH-Wildtype"
+   }
+  },
+  {
+   "id": "c068",
+   "line": "H4",
+   "slug": "h4",
+   "depmap": "ACH-000389",
+   "rrid": "CVCL_1239",
+   "owner": "DepMap",
+   "release": "DepMap Public 26Q3",
+   "field": "subtype",
+   "recorded": "CNS/Brain / Adult-Type Diffuse Glioma / Astrocytoma, IDH-Mutant",
+   "corrected": "IDH-wildtype diffuse glioma (not Astrocytoma, IDH-Mutant)",
+   "evidence": "Published IDH1 sequencing found no mutation, and DepMap's calls carry no IDH1 or IDH2 hotspot.",
+   "sources": [
+    {
+     "label": "PMID 19435942",
+     "href": "https://pubmed.ncbi.nlm.nih.gov/19435942/",
+     "what": "IDH1 sequencing of glioma lines (Ichimura et al. 2009)"
+    },
+    {
+     "label": "DepMap 26Q3 data",
+     "href": null,
+     "what": "DepMap 26Q3: no IDH1/IDH2 hotspot"
+    }
+   ],
+   "reported": "2026-12-21",
+   "page": {
+    "detailed": "Adult-Type Diffuse Glioma, IDH-Wildtype"
+   }
+  },
+  {
+   "id": "c069",
+   "line": "LNZTA3WT4",
+   "slug": "lnzta3wt4",
+   "depmap": "ACH-002269",
+   "rrid": "CVCL_3540",
+   "owner": "DepMap",
+   "release": "DepMap Public 26Q3",
+   "field": "subtype",
+   "recorded": "CNS/Brain / Adult-Type Diffuse Glioma / Astrocytoma, IDH-Mutant",
+   "corrected": "IDH-wildtype diffuse glioma (not Astrocytoma, IDH-Mutant)",
+   "evidence": "DepMap files its parent line LNZ308 as glioblastoma, IDH-wildtype, and DepMap's calls carry no IDH1 or IDH2 hotspot.",
+   "sources": [
+    {
+     "label": "Cellosaurus CVCL_3540",
+     "href": "https://www.cellosaurus.org/CVCL_3540",
+     "what": "derived from LNZ308"
+    },
+    {
+     "label": "DepMap 26Q3 data",
+     "href": null,
+     "what": "DepMap 26Q3: no IDH1/IDH2 hotspot; parent LNZ308 filed GB, IDH-wildtype"
+    }
+   ],
+   "reported": "2026-12-21",
+   "page": {
+    "detailed": "Adult-Type Diffuse Glioma, IDH-Wildtype"
+   }
+  },
+  {
+   "id": "c070",
+   "line": "SF268",
+   "slug": "sf268",
+   "depmap": "ACH-000655",
+   "rrid": "CVCL_1689",
+   "owner": "DepMap",
+   "release": "DepMap Public 26Q3",
+   "field": "subtype",
+   "recorded": "CNS/Brain / Adult-Type Diffuse Glioma / Astrocytoma, IDH-Mutant",
+   "corrected": "IDH-wildtype diffuse glioma (not Astrocytoma, IDH-Mutant)",
+   "evidence": "Neither DepMap's calls nor the NCI-60 exome (an independent sequencing) carry any IDH1 or IDH2 amino-acid change.",
+   "sources": [
+    {
+     "label": "PMID 23856246",
+     "href": "https://pubmed.ncbi.nlm.nih.gov/23856246/",
+     "what": "NCI-60 exome"
+    },
+    {
+     "label": "DepMap 26Q3 data",
+     "href": null,
+     "what": "DepMap 26Q3: no IDH1/IDH2 change"
+    }
+   ],
+   "reported": "2026-12-21",
+   "page": {
+    "detailed": "Adult-Type Diffuse Glioma, IDH-Wildtype"
+   }
+  },
+  {
+   "id": "c071",
+   "line": "EJ-1",
+   "slug": "mda-ej-1",
+   "depmap": "ACH-003100",
+   "rrid": "CVCL_UI82",
+   "owner": "DepMap",
+   "release": "DepMap Public 26Q3",
+   "field": "identity",
+   "recorded": "patient of T24 and SLR 20 (PT-Mi0cKz); donor female, 82, urinary tract; note: \"This line is a T24 derivative (ICLAC). DepMap metadata has been updated (as of 22Q2) to reflect this.\"",
+   "corrected": "MDA-EJ-1, an MD Anderson B-cell lymphoma line from a 43-year-old woman's ascites, not a derivative of T24",
+   "evidence": "DepMap links this model to the patient of the bladder lines T24 and SLR 20 and gives it T24's donor (82, urinary tract), and its public note calls it a T24 derivative. But the model it profiled is ATCC CRL-3380, the MD Anderson lymphoma line Cellosaurus records as MDA-EJ-1 (a 43-year-old woman, ascites), and its RNA is B-cell with no keratins. The T24-derived EJ-1 is a different line (CVCL_2893).",
+   "sources": [
+    {
+     "label": "ATCC CRL-3380",
+     "href": "https://www.atcc.org/products/crl-3380",
+     "what": "MDA-EJ-1, B-cell lymphoma"
+    },
+    {
+     "label": "Cellosaurus CVCL_UI82",
+     "href": "https://www.cellosaurus.org/CVCL_UI82",
+     "what": "MDA-EJ-1: female, 43, ascites"
+    },
+    {
+     "label": "DepMap 26Q3 data",
+     "href": null,
+     "what": "DepMap 26Q3 RNA: B-cell program, no keratins"
+    }
+   ],
+   "reported": "2026-12-21",
+   "page": {
+    "age": 43,
+    "site": "ascites",
+    "origin": null,
+    "sisters": []
+   }
+  },
+  {
+   "id": "c072",
+   "line": "A-253",
+   "slug": "a-253",
+   "depmap": "ACH-000740",
+   "rrid": "CVCL_1060",
+   "owner": "DepMap",
+   "release": "DepMap Public 26Q3",
+   "field": "type",
+   "recorded": "Head and Neck / Head and Neck Squamous Cell Carcinoma / Oral Cavity Squamous Cell Carcinoma",
+   "corrected": "Salivary gland (submandibular) mucoepidermoid carcinoma (not oral cavity squamous)",
+   "evidence": "ATCC records the source as the submandibular salivary gland, and Wustrow et al. 1988 describe A-253 as mucoepidermoid cancer cells of the submandibular gland.",
+   "sources": [
+    {
+     "label": "ATCC HTB-41",
+     "href": "https://www.atcc.org/products/htb-41",
+     "what": "submaxillary salivary gland"
+    },
+    {
+     "label": "PMID 3138611",
+     "href": "https://pubmed.ncbi.nlm.nih.gov/3138611/",
+     "what": "mucoepidermoid cancer cells of the submandibular gland"
+    }
+   ],
+   "reported": "2026-12-21",
+   "page": {
+    "detailed": "Mucoepidermoid Carcinoma (salivary gland)",
+    "site": "submandibular salivary gland"
+   }
+  },
+  {
+   "id": "c073",
+   "line": "UPCI-SCC-152",
+   "slug": "upci-scc-152",
+   "depmap": "ACH-001228",
+   "rrid": "CVCL_C058",
+   "owner": "DepMap",
+   "release": "DepMap Public 26Q3",
+   "field": "type",
+   "recorded": "Head and Neck / Head and Neck Squamous Cell Carcinoma / Oral Cavity Squamous Cell Carcinoma",
+   "corrected": "Hypopharynx squamous cell carcinoma (recurrence; original tumour at the base of tongue), not oral cavity",
+   "evidence": "ATCC records a squamous carcinoma of the hypopharynx from a recurrent tumour whose original site was the base of the tongue (oropharynx), and Walline et al. 2017 state hypopharynx.",
+   "sources": [
+    {
+     "label": "ATCC CRL-3240",
+     "href": "https://www.atcc.org/products/crl-3240",
+     "what": "hypopharynx; original site base of tongue"
+    },
+    {
+     "label": "PMID 28236344",
+     "href": "https://pubmed.ncbi.nlm.nih.gov/28236344/",
+     "what": "hypopharynx"
+    }
+   ],
+   "reported": "2026-12-21",
+   "page": {
+    "detailed": "Hypopharynx Squamous Cell Carcinoma",
+    "site": "hypopharynx"
+   }
+  },
+  {
+   "id": "c074",
+   "line": "Ty-82",
+   "slug": "ty-82",
+   "depmap": "ACH-001676",
+   "rrid": "CVCL_3220",
+   "owner": "DepMap",
+   "release": "DepMap Public 26Q3",
+   "field": "type",
+   "recorded": "Head and Neck / Head and Neck Carcinoma, Other / NUT Midline Carcinoma of the Head and Neck",
+   "corrected": "Thoracic (thymic) NUT carcinoma, not head and neck",
+   "evidence": "The originating paper and JCRB describe a thymic carcinoma, now known as a NUT carcinoma of the thorax; DepMap's own collection site is the thymus.",
+   "sources": [
+    {
+     "label": "PMID 1730520",
+     "href": "https://pubmed.ncbi.nlm.nih.gov/1730520/",
+     "what": "thymic carcinoma"
+    },
+    {
+     "label": "JCRB JCRB1330",
+     "href": null,
+     "what": "thymic carcinoma cell line"
+    }
+   ],
+   "reported": "2026-12-21",
+   "page": {
+    "detailed": "NUT Carcinoma of the Thymus",
+    "disease": "NUT Carcinoma"
+   }
+  },
+  {
+   "id": "c075",
+   "line": "639-V",
+   "slug": "639v",
+   "depmap": "ACH-000973",
+   "rrid": "CVCL_1048",
+   "owner": "DepMap",
+   "release": "DepMap Public 26Q3",
+   "field": "type",
+   "recorded": "Bladder/Urinary Tract / Urethral Cancer / Urethral Urothelial Carcinoma",
+   "corrected": "Upper Tract (Ureter) Urothelial Carcinoma, not urethral",
+   "evidence": "DSMZ, the depositor, records the tumour as removed from the left ureter; Cellosaurus classes it as ureter (upper tract) urothelial carcinoma.",
+   "sources": [
+    {
+     "label": "DSMZ ACC-413",
+     "href": "https://www.dsmz.de/collection/catalogue/details/culture/ACC-413",
+     "what": "left ureter"
+    },
+    {
+     "label": "Cellosaurus CVCL_1048",
+     "href": "https://www.cellosaurus.org/CVCL_1048",
+     "what": "ureter urothelial carcinoma"
+    }
+   ],
+   "reported": "2026-12-21",
+   "page": {
+    "detailed": "Upper Tract Urothelial Carcinoma",
+    "disease": "Bladder Urothelial Carcinoma",
+    "site": "ureter"
+   }
+  },
+  {
+   "id": "c076",
+   "line": "CCLF_OVPA_0001_T",
+   "slug": null,
+   "depmap": "ACH-002419",
+   "rrid": null,
+   "owner": "DepMap",
+   "release": "DepMap Public 26Q3",
+   "field": "type",
+   "recorded": "Uterus / Endometrial Carcinoma / Uterine Carcinosarcoma/Uterine Malignant Mixed Mullerian Tumor",
+   "corrected": "Ovary / Ovarian Carcinosarcoma (malignant mixed Mullerian tumour), not uterine",
+   "evidence": "The model's record at the NCI Genomic Data Commons (HCMI) gives the primary site as the ovary and the diagnosis as a Mullerian mixed tumour; the HCMI model ID's own site code is C56 (ovary), the archived CancerModels.Org record files it as an ovarian carcinosarcoma, ATCC lists it as an ovarian model, and DepMap's own collection site and CCLE name already say ovary.",
+   "sources": [
+    {
+     "label": "NCI GDC case HCM-BROD-1117-C56",
+     "href": "https://portal.gdc.cancer.gov/cases/a8856f5a-594e-4ce6-86f2-4ddc5ec46df5",
+     "what": "primary site: ovary; Mullerian mixed tumor"
+    },
+    {
+     "label": "CancerModels.Org S-CMO3360",
+     "href": "https://www.ebi.ac.uk/biostudies/studies/S-CMO3360",
+     "what": "histology: ovarian carcinosarcoma; primary site: ovary"
+    }
+   ],
+   "reported": "2026-12-21",
+   "page": {
+    "detailed": "Ovarian Carcinosarcoma",
+    "disease": "Ovarian Cancer"
+   }
+  },
+  {
+   "id": "c077",
+   "line": "HCM-BROD-1130-C06",
+   "slug": null,
+   "depmap": "ACH-003476",
+   "rrid": null,
+   "owner": "DepMap",
+   "release": "DepMap Public 26Q3",
+   "field": "type",
+   "recorded": "Esophagus/Stomach / Esophageal Squamous Cell Carcinoma / Esophageal Squamous Cell Carcinoma",
+   "corrected": "Head and Neck / oral cavity squamous cell carcinoma, not esophageal",
+   "evidence": "The model's record at the NCI Genomic Data Commons (HCMI) gives the primary site as the mouth and the diagnosis as a keratinizing squamous cell carcinoma, and the HCMI model ID's own site code is C06 (mouth); the archived CancerModels.Org record files it as a lip and oral cavity squamous cell carcinoma, and DepMap files a comparable C06 model (HCM-BROD-1131-C06) as head and neck.",
+   "sources": [
+    {
+     "label": "NCI GDC case HCM-BROD-1130-C06",
+     "href": "https://portal.gdc.cancer.gov/cases/cb56773d-4a53-4313-8c10-51254698b3bd",
+     "what": "primary site: mouth; keratinizing SCC"
+    },
+    {
+     "label": "CancerModels.Org S-CMO3461",
+     "href": "https://www.ebi.ac.uk/biostudies/studies/S-CMO3461",
+     "what": "histology: lip and oral cavity squamous cell carcinoma; primary site: mouth"
+    }
+   ],
+   "reported": "2026-12-21",
+   "page": {
+    "detailed": "Oral Cavity Squamous Cell Carcinoma",
+    "disease": "Head and Neck Squamous Cell Carcinoma"
+   }
+  },
+  {
+   "id": "c078",
+   "line": "UW228",
+   "slug": "uw228",
+   "depmap": "ACH-001232",
+   "rrid": "CVCL_8585",
+   "owner": "Cellosaurus",
+   "release": "Cellosaurus 57",
+   "field": "sex",
+   "recorded": "Female",
+   "corrected": "Male",
+   "evidence": "The DepMap stock expresses all five Y-specific genes and carries them in its whole-genome copy number; DepMap lists the line as male.",
+   "sources": [
+    {
+     "label": "DepMap 26Q3 data",
+     "href": null,
+     "what": "DepMap 26Q3 RNA and WGS copy number of Y genes"
+    }
+   ],
+   "reported": "2026-12-21",
+   "page": null
+  },
+  {
+   "id": "c079",
+   "line": "A-498",
+   "slug": "a-498",
+   "depmap": "ACH-000555",
+   "rrid": "CVCL_1056",
+   "owner": "Cellosaurus",
+   "release": "Cellosaurus 57",
+   "field": "sex",
+   "recorded": "Male",
+   "corrected": "Female",
+   "evidence": "ATCC and DSMZ, the depositors, record a 52-year-old female donor, and DepMap's RNA of the line expresses none of the five Y-specific genes.",
+   "sources": [
+    {
+     "label": "ATCC HTB-44",
+     "href": "https://www.atcc.org/products/htb-44",
+     "what": "52-year-old female"
+    },
+    {
+     "label": "DSMZ ACC-55",
+     "href": "https://www.dsmz.de/collection/catalogue/details/culture/ACC-55",
+     "what": "52-year-old woman"
+    },
+    {
+     "label": "DepMap 26Q3 data",
+     "href": null,
+     "what": "DepMap 26Q3 RNA: Y-specific genes silent"
+    }
+   ],
+   "reported": "2026-12-21",
+   "page": null
+  },
+  {
+   "id": "c080",
+   "line": "KYM-1",
+   "slug": "kym-1",
+   "depmap": "ACH-000607",
+   "rrid": "CVCL_3007",
+   "owner": "Cellosaurus",
+   "release": "Cellosaurus 57",
+   "field": "type",
+   "recorded": "Embryonal rhabdomyosarcoma",
+   "corrected": "Extrarenal malignant rhabdoid tumour (not embryonal rhabdomyosarcoma)",
+   "evidence": "Uno et al. 2002, already cited in the record for the homozygous SMARCB1 deletion, concluded the line 'should be MRT rather than RMS'; MYOD1 and MYOG are not expressed.",
+   "sources": [
+    {
+     "label": "PMID 11921280",
+     "href": "https://pubmed.ncbi.nlm.nih.gov/11921280/",
+     "what": "should be MRT rather than RMS"
+    },
+    {
+     "label": "DepMap 26Q3 data",
+     "href": null,
+     "what": "DepMap: SMARCB1 copy number about 0; MYOD1, MYOG silent"
+    }
+   ],
+   "reported": "2026-12-21",
+   "page": null
+  },
+  {
+   "id": "c081",
+   "line": "OCI-Ly13.2",
+   "slug": "oci-ly13-2",
+   "depmap": "ACH-001148",
+   "rrid": "CVCL_8797",
+   "owner": "Cellosaurus",
+   "release": "Cellosaurus 57",
+   "field": "type",
+   "recorded": "Diffuse large B-cell lymphoma",
+   "corrected": "ALK-negative anaplastic large cell lymphoma (not diffuse large B-cell lymphoma)",
+   "evidence": "The line's RNA is T-cell with no B-cell markers, and Cayrol et al. 2017 characterise it as ALK-negative anaplastic large cell lymphoma.",
+   "sources": [
+    {
+     "label": "PMID 28134252",
+     "href": "https://pubmed.ncbi.nlm.nih.gov/28134252/",
+     "what": ""
+    },
+    {
+     "label": "DepMap 26Q3 data",
+     "href": null,
+     "what": "DepMap 26Q3 RNA: T-cell program"
+    }
+   ],
+   "reported": "2026-12-21",
+   "page": null
+  },
+  {
+   "id": "c082",
+   "line": "OCI-Ly12",
+   "slug": "oci-ly12",
+   "depmap": "ACH-001147",
+   "rrid": "CVCL_8796",
+   "owner": "Cellosaurus",
+   "release": "Cellosaurus 57",
+   "field": "type",
+   "recorded": "Grade 1 follicular lymphoma; Follicular lymphoma",
+   "corrected": "Peripheral T-cell lymphoma, NOS (not follicular lymphoma)",
+   "evidence": "The DepMap stock expresses a T-cell program with no B-cell markers; DepMap files it as a T-cell lymphoma and Cayrol et al. 2017 treat it as peripheral T-cell lymphoma, NOS. Its CREBBP and KMT2D changes are also seen in follicular lymphoma.",
+   "sources": [
+    {
+     "label": "PMID 28134252",
+     "href": "https://pubmed.ncbi.nlm.nih.gov/28134252/",
+     "what": ""
+    },
+    {
+     "label": "DepMap 26Q3 data",
+     "href": null,
+     "what": "DepMap 26Q3 RNA: T-cell program"
+    }
+   ],
+   "reported": "2026-12-21",
+   "page": null
+  },
+  {
+   "id": "c083",
+   "line": "EPLC-272H",
+   "slug": "eplc-272h",
+   "depmap": "ACH-000585",
+   "rrid": "CVCL_1197",
+   "owner": "Cellosaurus",
+   "release": "Cellosaurus 57",
+   "field": "type",
+   "recorded": "Lung mucoepidermoid carcinoma",
+   "corrected": "Lung squamous cell carcinoma (not mucoepidermoid)",
+   "evidence": "DSMZ describes the source tumour as an undifferentiated squamous cell carcinoma of the lung ('epidermoid lung carcinoma'); the line is squamous (KRT5, TP63) with no MAML2 fusion.",
+   "sources": [
+    {
+     "label": "DSMZ ACC-383",
+     "href": "https://www.dsmz.de/collection/catalogue/details/culture/ACC-383",
+     "what": "squamous cell carcinoma, 'epidermoid'"
+    },
+    {
+     "label": "DepMap 26Q3 data",
+     "href": null,
+     "what": "DepMap: KRT5, TP63; no MAML2 fusion"
+    }
+   ],
+   "reported": "2026-12-21",
+   "page": null
+  },
+  {
+   "id": "c084",
+   "line": "A4/Fukuda",
+   "slug": "a4-fukuda",
+   "depmap": null,
+   "rrid": "CVCL_1064",
+   "owner": "Cellosaurus",
+   "release": "Cellosaurus 57",
+   "field": "type",
+   "recorded": "Adult B acute lymphoblastic leukemia; Precursor B-cell acute lymphoblastic leukemia",
+   "corrected": "Diffuse large B-cell lymphoma (not B acute lymphoblastic leukemia)",
+   "evidence": "The originating paper derived the line from a diffuse large cell lymphoma, JCRB lists a B-cell non-Hodgkin lymphoma, and the line is plasmablastic with no precursor program; its sister line A3/Kawakami is recorded as DLBCL.",
+   "sources": [
+    {
+     "label": "PMID 6601597",
+     "href": "https://pubmed.ncbi.nlm.nih.gov/6601597/",
+     "what": "originating paper"
+    },
+    {
+     "label": "JCRB JCRB0097",
+     "href": null,
+     "what": "B-cell non-Hodgkin lymphoma"
+    },
+    {
+     "label": "DepMap 26Q3 data",
+     "href": null,
+     "what": "DepMap 26Q3 RNA: no DNTT, CD34, VPREB1"
+    }
+   ],
+   "reported": "2026-12-21",
+   "page": null
+  },
+  {
+   "id": "c085",
+   "line": "TE 441.T",
+   "slug": "te-441-t",
+   "depmap": "ACH-000772",
+   "rrid": "CVCL_1754",
+   "owner": "Cellosaurus",
+   "release": "Cellosaurus 57",
+   "field": "type",
+   "recorded": "Rhabdomyosarcoma",
+   "corrected": "CIC-DUX4 sarcoma (not rhabdomyosarcoma)",
+   "evidence": "The line carries a CIC-DUX4 fusion with strong CIC-DUX4 target expression and no myogenic markers; DepMap files it as CIC-DUX4 sarcoma.",
+   "sources": [
+    {
+     "label": "DepMap 26Q3 data",
+     "href": null,
+     "what": "DepMap: CIC-DUX4 fusion, 29 reads; ETV4, VGF high; MYOD1, MYOG silent"
+    }
+   ],
+   "reported": "2026-12-21",
+   "page": null
+  },
+  {
+   "id": "c086",
+   "line": "T3M-11",
+   "slug": "t3m-11",
+   "depmap": "ACH-002034",
+   "rrid": "CVCL_8066",
+   "owner": "Cellosaurus",
+   "release": "Cellosaurus 57",
+   "field": "type",
+   "recorded": "Lung small cell carcinoma; Small cell lung cancer",
+   "corrected": "NUT carcinoma of the lung (not small cell lung cancer)",
+   "evidence": "The line carries BRD4-NUTM1 (431 reads) and expresses NUTM1 and TP63 with no neuroendocrine program; DepMap files it as NUT carcinoma of the lung.",
+   "sources": [
+    {
+     "label": "DepMap 26Q3 data",
+     "href": null,
+     "what": "DepMap: BRD4-NUTM1, 431 reads"
+    }
+   ],
+   "reported": "2026-12-21",
+   "page": null
+  },
+  {
+   "id": "c087",
+   "line": "SW1271",
+   "slug": "sw1271",
+   "depmap": "ACH-000890",
+   "rrid": "CVCL_1716",
+   "owner": "Cellosaurus",
+   "release": "Cellosaurus 57",
+   "field": "type",
+   "recorded": "Lung small cell carcinoma; Small cell lung cancer",
+   "corrected": "SMARCA4-deficient lung malignancy (not small cell lung cancer)",
+   "evidence": "Ng et al. 2024 reclassified SW1271 as a SMARCA4-deficient malignancy clustering with SMARCA4-mutant NSCLC; the record carries that caution for five sister lines but not this one. The line has no neuroendocrine program and carries SMARCA4 N774K.",
+   "sources": [
+    {
+     "label": "PMID 38180245",
+     "href": "https://pubmed.ncbi.nlm.nih.gov/38180245/",
+     "what": "reclassification of SCLC-annotated lines (Ng et al. 2024)"
+    },
+    {
+     "label": "DepMap 26Q3 data",
+     "href": null,
+     "what": "DepMap: SMARCA4 N774K, AF 0.97; ASCL1, NEUROD1, INSM1 silent"
+    }
+   ],
+   "reported": "2026-12-21",
+   "page": null
+  },
+  {
+   "id": "c088",
+   "line": "Onda 8",
+   "slug": "onda-8",
+   "depmap": "ACH-001623",
+   "rrid": "CVCL_4W68",
+   "owner": "Cellosaurus",
+   "release": "Cellosaurus 57",
+   "field": "type",
+   "recorded": "Glioblastoma",
+   "corrected": "Supratentorial ZFTA-RELA ependymoma (not glioblastoma)",
+   "evidence": "The line carries the ZFTA(C11orf95)-RELA fusion (138 reads) with high L1CAM and CCND1, the signature of a supratentorial ependymoma; DepMap has reclassified it.",
+   "sources": [
+    {
+     "label": "DepMap 26Q3 data",
+     "href": null,
+     "what": "DepMap: ZFTA-RELA fusion, 138 reads"
+    }
+   ],
+   "reported": "2026-12-21",
+   "page": null
+  },
+  {
+   "id": "c089",
+   "line": "Hs 729.T",
+   "slug": "hs-729-t",
+   "depmap": null,
+   "rrid": "CVCL_0871",
+   "owner": "Cellosaurus",
+   "release": "Cellosaurus 57",
+   "field": "type",
+   "recorded": "Embryonal rhabdomyosarcoma",
+   "corrected": "Fibroblast culture (not embryonal rhabdomyosarcoma)",
+   "evidence": "DepMap notes that after analysis the line is a fibroblast, and its RNA agrees (high COL1A1, no MYOD1 or MYOG); the record carries this note for many sibling Hs lines but not this one.",
+   "sources": [
+    {
+     "label": "doi:10.1101/166199",
+     "href": "https://doi.org/10.1101/166199",
+     "what": "fibroblast note"
+    },
+    {
+     "label": "DepMap 26Q3 data",
+     "href": null,
+     "what": "DepMap 26Q3 RNA: COL1A1 high, MYOD1/MYOG silent"
+    }
+   ],
+   "reported": "2026-12-21",
+   "page": null
+  },
+  {
+   "id": "c090",
+   "line": "COLO 704",
+   "slug": "colo-704",
+   "depmap": "ACH-001042",
+   "rrid": "CVCL_1994",
+   "owner": "Cellosaurus",
+   "release": "Cellosaurus 57",
+   "field": "type",
+   "recorded": "High grade ovarian serous adenocarcinoma",
+   "corrected": "Endometrial adenocarcinoma (the COLO 684 donor), not ovarian serous",
+   "evidence": "DSMZ found COLO-704 STR-identical to the endometrial line COLO 684 and states it must not be used as a model of ovarian adenocarcinoma; the record's own HLA typing is identical for the two.",
+   "sources": [
+    {
+     "label": "DSMZ ACC-198",
+     "href": "https://www.dsmz.de/collection/catalogue/details/culture/ACC-198",
+     "what": "STR-identical to COLO-684; not an ovarian model"
+    },
+    {
+     "label": "PMID 26589293",
+     "href": "https://pubmed.ncbi.nlm.nih.gov/26589293/",
+     "what": "HLA typing"
+    }
+   ],
+   "reported": "2026-12-21",
+   "page": null
+  },
+  {
+   "id": "c091",
+   "line": "1777N Rpmet",
+   "slug": "1777n-rpmet",
+   "depmap": "ACH-001438",
+   "rrid": "CVCL_2277",
+   "owner": "Cellosaurus",
+   "release": "Cellosaurus 57",
+   "field": "origin",
+   "recorded": "In situ; Retroperitoneal lymph node",
+   "corrected": "Metastatic (retroperitoneal)",
+   "evidence": "ECACC states the line was established from a retroperitoneal metastasis of a non-seminomatous germ cell carcinoma.",
+   "sources": [
+    {
+     "label": "ECACC 06011801",
+     "href": null,
+     "what": "retro-peritoneal metastasis"
+    }
+   ],
+   "reported": "2026-12-21",
+   "page": null
+  },
+  {
+   "id": "c092",
+   "line": "NCI-H2405",
+   "slug": "nci-h2405",
+   "depmap": "ACH-000121",
+   "rrid": "CVCL_1551",
+   "owner": "Cellosaurus",
+   "release": "Cellosaurus 57",
+   "field": "origin",
+   "recorded": "In situ; Lung",
+   "corrected": "Metastatic (ascites)",
+   "evidence": "ATCC records the line as established from ascites, a metastatic site.",
+   "sources": [
+    {
+     "label": "ATCC CRL-5944",
+     "href": "https://www.atcc.org/products/crl-5944",
+     "what": "from ascites, a metastatic site"
+    }
+   ],
+   "reported": "2026-12-21",
+   "page": null
+  },
+  {
+   "id": "c093",
+   "line": "NCI-H1915",
+   "slug": "nci-h1915",
+   "depmap": "ACH-000434",
+   "rrid": "CVCL_1505",
+   "owner": "Cellosaurus",
+   "release": "Cellosaurus 57",
+   "field": "origin",
+   "recorded": "In situ; Lung",
+   "corrected": "Metastatic (brain)",
+   "evidence": "ATCC records the line as developed from a brain metastasis.",
+   "sources": [
+    {
+     "label": "ATCC CRL-5904",
+     "href": "https://www.atcc.org/products/crl-5904",
+     "what": "brain metastasis"
+    }
+   ],
+   "reported": "2026-12-21",
+   "page": null
+  },
+  {
+   "id": "c094",
+   "line": "NCI-H2023",
+   "slug": "nci-h2023",
+   "depmap": "ACH-000781",
+   "rrid": "CVCL_1515",
+   "owner": "Cellosaurus",
+   "release": "Cellosaurus 57",
+   "field": "origin",
+   "recorded": "In situ; Lung",
+   "corrected": "Metastatic (lymph node)",
+   "evidence": "ATCC records the line as from a lymph node, a metastatic site.",
+   "sources": [
+    {
+     "label": "ATCC CRL-5912",
+     "href": "https://www.atcc.org/products/crl-5912",
+     "what": "lymph node, a metastatic site"
+    }
+   ],
+   "reported": "2026-12-21",
+   "page": null
+  },
+  {
+   "id": "c095",
+   "line": "NCI-H1869",
+   "slug": "nci-h1869",
+   "depmap": "ACH-000894",
+   "rrid": "CVCL_1500",
+   "owner": "Cellosaurus",
+   "release": "Cellosaurus 57",
+   "field": "origin",
+   "recorded": "In situ; Lung",
+   "corrected": "Metastatic (pleural effusion)",
+   "evidence": "ATCC records the line as from a pleural effusion, a metastatic site.",
+   "sources": [
+    {
+     "label": "ATCC CRL-5900",
+     "href": "https://www.atcc.org/products/crl-5900",
+     "what": "pleural effusion, a metastatic site"
+    }
+   ],
+   "reported": "2026-12-21",
+   "page": null
+  },
+  {
+   "id": "c096",
+   "line": "HS-Sch-2",
+   "slug": "hs-sch-2",
+   "depmap": "ACH-002066",
+   "rrid": "CVCL_8718",
+   "owner": "Cellosaurus",
+   "release": "Cellosaurus 57",
+   "field": "origin",
+   "recorded": "Metastatic; Peripheral nervous system, left sciatic nerve",
+   "corrected": "Primary",
+   "evidence": "Magallon-Lorenz et al. 2023 (Table 1) give HS-Sch-2 as a primary tumour; STS-26T is the only metastasis in that series.",
+   "sources": [
+    {
+     "label": "PMID 36818284",
+     "href": "https://pubmed.ncbi.nlm.nih.gov/36818284/",
+     "what": "Table 1: primary"
+    }
+   ],
+   "reported": "2026-12-21",
+   "page": null
+  },
+  {
+   "id": "c097",
+   "line": "TUR",
+   "slug": "tur",
+   "depmap": "ACH-002314",
+   "rrid": "CVCL_1775",
+   "owner": "Cellosaurus",
+   "release": "Cellosaurus 57",
+   "field": "msi",
+   "recorded": "Instable (MSI-high) (Sanger).",
+   "corrected": "Microsatellite stable (MSS)",
+   "evidence": "DepMap's MSI score for TUR (1.44) sits among stable lines; it carries 318 coding variants and 17 frameshifts where MSI-high lines carry a median of 1,830 and 359, no mismatch-repair alteration, and its parent U-937 is recorded as stable.",
+   "sources": [
+    {
+     "label": "PMID 10739008",
+     "href": "https://pubmed.ncbi.nlm.nih.gov/10739008/",
+     "what": ""
+    },
+    {
+     "label": "PMID 11226526",
+     "href": "https://pubmed.ncbi.nlm.nih.gov/11226526/",
+     "what": ""
+    },
+    {
+     "label": "DepMap 26Q3 data",
+     "href": null,
+     "what": "DepMap: MSI score 1.44; 318 variants, 17 frameshifts"
+    }
+   ],
+   "reported": "2026-12-21",
+   "page": null
+  },
+  {
+   "id": "c098",
+   "line": "MCC13",
+   "slug": "mcc13",
+   "depmap": "ACH-001550",
+   "rrid": "CVCL_2583",
+   "owner": "Cellosaurus",
+   "release": "Cellosaurus 57",
+   "field": "variant",
+   "recorded": "TP53 p.Ser241Pro (c.721T>C)",
+   "corrected": "TP53 p.Ser241Phe (c.721_722delinsTT), not p.Ser241Pro",
+   "evidence": "The record cites Table 1 of PubMed 10732753, which gives MCC13 as 857C>T;858C>T S241F, a two-base change to phenylalanine; DepMap's calls for the line are S241F.",
+   "sources": [
+    {
+     "label": "PMID 10732753",
+     "href": "https://pubmed.ncbi.nlm.nih.gov/10732753/",
+     "what": "Table 1: S241F"
+    },
+    {
+     "label": "DepMap 26Q3 data",
+     "href": null,
+     "what": "DepMap: TP53 S241F"
+    }
+   ],
+   "reported": "2026-12-21",
+   "page": null
+  }
+ ]
+}

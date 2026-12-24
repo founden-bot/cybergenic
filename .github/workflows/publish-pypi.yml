@@ -1,0 +1,42 @@
+name: Publish to PyPI
+
+# PyPI trusts this workflow in this repository (Trusted Publishing), so no token is stored anywhere.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.14"
+      - run: pip install build
+      - run: python -m build
+      - name: Test the built wheel, not the source tree
+        run: |
+          pip install "$(ls dist/*.whl)[dev,reproduce]"
+          mkdir -p /tmp/wheel-test && cp -r tests /tmp/wheel-test/ && cd /tmp/wheel-test && python -m pytest -q tests
+      - uses: actions/upload-artifact@v7
+        with:
+          name: dist
+          path: dist/
+
+  publish:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: pypi
+      url: https://pypi.org/p/cybergenic
+    permissions:
+      id-token: write
+    steps:
+      - uses: actions/download-artifact@v8
+        with:
+          name: dist
+          path: dist/
+      - uses: pypa/gh-action-pypi-publish@release/v1

@@ -1,0 +1,34 @@
+name: Reproduce RB1 and CKS1B
+
+# Recomputes the claim from the pinned DepMap and DEMETER2 files on each release and once a month, so the published
+# reproduction keeps running as the code ages. The pseudoreplication claim needs the gene tier table, which is not
+# public, so only its offline tests run here (ci.yml).
+on:
+  push:
+    tags: ["v*"]
+  schedule:
+    - cron: "17 6 1 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  rb1-cks1b:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.14"
+      - uses: actions/cache@v6
+        with:
+          path: ~/.cache/cybergenic/reproduce
+          key: reproduce-depmap-24q4-v1
+      - run: pip install ".[reproduce]"
+      - run: cybergenic reproduce rb1-cks1b --json rb1-v2.json
+      - run: cybergenic check-preprint rb1-v2.json
+      - uses: actions/upload-artifact@v7
+        with:
+          name: rb1-v2-report
+          path: rb1-v2.json

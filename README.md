@@ -70,6 +70,13 @@ p-value from the counts printed beside it. With one, it checks a report you made
 
 `cybergenic cite` prints BibTeX for the preprint, the record corrections and this software.
 
+## Preclinical Panel Audit (Commercial / AWS Marketplace)
+
+For full planned-panel audits across cancer cell lines, organoids, and patient-derived models (identity faults, duplicate donors, modality-specific target and pathway readiness, and transient in-memory confidential HTML reports), teams can either:
+
+- Subscribe directly via [AWS Marketplace (Cybergenic Preclinical Panel Audit)](https://aws.amazon.com/marketplace/pp/prodview-dzohi7nnoh3la) using existing AWS billing, or
+- Request a non-confidential evaluation scope at [cybergenic.im/licensing](https://cybergenic.im/licensing).
+
 ## Versions 1.x
 
 Version 2 leaves out the gene, drug and model audits of earlier versions. Those are now

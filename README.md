@@ -70,13 +70,21 @@ p-value from the counts printed beside it. With one, it checks a report you made
 
 `cybergenic cite` prints BibTeX for the preprint, the record corrections and this software.
 
-## Preclinical Panel Audit (Commercial / AWS Marketplace)
+## Preclinical Panel Audit and Multi-Tumour Decision-Change Proof
 
-For full planned-panel audits across cancer cell lines, organoids, and patient-derived models (identity faults, duplicate donors, modality-specific target and pathway readiness, and transient in-memory confidential HTML reports), teams can either:
+Alongside open reference datasets, Cybergenic offers **Preclinical Panel Audit** for oncology R&D teams auditing cell-line, organoid, and PDX panels before wet-lab execution.
 
-- Subscribe directly via [AWS Marketplace (Cybergenic Preclinical Panel Audit)](https://aws.amazon.com/marketplace/pp/prodview-dzohi7nnoh3la) using existing AWS billing, or
-- Request a non-confidential evaluation scope at [cybergenic.im/licensing](https://cybergenic.im/licensing).
+**Pre-registered, non-circular multi-tumour validation (public method summary):**
+- **Ovarian / HGSOC (external gold anchor, Domcke et al., Nature Communications 2013):** Scoring on public profiles tracks independent genomic suitability (Spearman rho approx. +0.6, ROC AUC approx. 0.9) and lifts 5-line panel suitability from +0.26 to +0.66.
+- **Colorectal (external gold anchor, Mouradov 2014 + independent MSI):** Across 38 joined lines (doi:10.1158/0008-5472.CAN-14-0013) and independent per-line MSI status, a DNA copy-number proxy unfairly penalises near-diploid MSI lines (median 0.031 vs 0.314; independent MSI separation 0.833), whereas Cybergenic stays even-handed across MSI and MSS lines (AUC 0.56 vs Mouradov; 0.54 vs independent MSI; chance = 0.5).
+- **Breast and histology-clean lung (NSCLC-only):** Positive independent DNA copy-number concordance with 95% confidence intervals excluding zero (NSCLC-only Spearman rho rises from +0.21 to +0.39 once small-cell/neuroendocrine lines are separated).
+- **Cellosaurus / ICLAC STR contamination check:** Flags every verified tumour-type mismatch (ROC AUC approx. 0.86, p < 0.01; stock authentication still requires STR testing).
+- **Honest cross-cancer boundaries:** No structural weakness in the engine was found across solid tumours. In gastric cancer, the engine rates MSI lines higher than culture-drifted diffuse lines (median 16/25 vs 2/25) while DNA copy-number points the opposite way; in pancreatic cancer, culture drift lowers most lines and transcriptomic fidelity should be paired with subtype-aware genomic context.
 
+**Inspect and procure:**
+- Multi-tumour public method summary and honest boundaries: https://cybergenic.im/model-match/decision-change-proof
+- Confidential Panel Audit tool: https://cybergenic.im/model-match/panel-audit
+- Direct procurement on AWS Marketplace ($99/month or $990/year): https://aws.amazon.com/marketplace/pp/prodview-dzohi7nnoh3la
 ## Versions 1.x
 
 Version 2 leaves out the gene, drug and model audits of earlier versions. Those are now

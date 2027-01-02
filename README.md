@@ -132,3 +132,11 @@ curl -s -X POST https://cybergenic.im/api/pilot-eval \
   -H "Content-Type: application/json" \
   -d '{"mode":"pdo_arrayfree_sample"}'
 ```
+
+## AI Agent & MCP Server v2.1.0 (Zero-Auth Live Panel QC)
+
+Connect Claude Code, Claude Desktop, Cursor, or ChatGPT directly to Cybergenic's free Streamable HTTP MCP server (`https://cybergenic.im/mcp`, `v2.1.0`, **10 public zero-auth tools**):
+
+- **`run_panel_qc_check`** (new in `v2.1.0`): Run server-only, zero-storage in-memory QC checks on synthetic benchmarks (`pdo_arrayfree_sample`, `in_vivo_tgi`, `in_vivo_pdx_kinetics` [pending independent replication audit], `crispr_screen`) or coded TSV/CSV functional tables directly from your AI coding assistant.
+- **Machine-readable discovery:** [`/llms.txt`](https://cybergenic.im/llms.txt), [`/llms-full.txt`](https://cybergenic.im/llms-full.txt), [`/.well-known/agent-card.json`](https://cybergenic.im/.well-known/agent-card.json), and [`/.well-known/mcp/server-card.json`](https://cybergenic.im/.well-known/mcp/server-card.json).
+- **Self-serve scientist workflows:** [60-Second Coded Check](https://cybergenic.im/panel-qc#live-check) | [$0 Coded Blind Check](https://cybergenic.im/panel-qc#blind-eval) | [Team $99/mo & Pro $29/mo](https://cybergenic.im/panel-qc#buy) | [2-Page Executive Brief (DOI 10.5281/zenodo.25896278)](https://cybergenic.im/data/Cybergenic-2027-3D-PDO-ROI-and-MultiOmic-QC-Brief.pdf).

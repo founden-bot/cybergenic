@@ -115,3 +115,20 @@ hello@cybergenic.im.
 - **Clinical MS / K-GG Assay-Blindness Guardrails:** tryptic K-GG activating neddylation-site peptide-blindness abstention (`0/3` cohorts on 5-aa tryptic cleavage sites vs `248/248` detectable 12-aa sites) and unfractionated DIA-MS E3-receptor dropout abstention (`p = 3.15e-5`).
 - **CRISPR E3 Escape Asymmetry & Epithelial Efflux/Glue Gates:** E3 resistance-escape asymmetry (`p = 0.00269`), epithelial peptidomimetic/bivalent UPS & degrader efflux gating (`q = 9.85e-8` to `0.030`, boronates exempt `p = 0.214-0.240`), and continuous molecular-glue E3 RNA gating (`q = 1.05e-5` vs bulk MS `p = 0.837`). Six refuted sub-claims excluded before release.
 - Full method summary: https://cybergenic.im/model-match/decision-change-proof | Confidential Panel Audit: https://cybergenic.im/model-match/panel-audit
+### 3D PDO Normal-Overgrowth, Multi-Omic QC & Pre-Screen ROI (v2.4.0, Live)
+- **Live 60-second coded check (no account required):** https://cybergenic.im/panel-qc
+- **2-page Executive Proof Brief (PDF):** https://cybergenic.im/data/Cybergenic-2027-3D-PDO-ROI-and-MultiOmic-QC-Brief.pdf
+- **Zero-overlap unseen validation across 66+ public cohorts and 10 unseen 3D PDO biobanks** (zero development-cohort reuse; all scoring parameters, probe lists, and thresholds remain strictly server-only):
+  - **Pillar 23B (Array-Free RNA-seq + WES/Panel PDO Normal-Overgrowth QC):** `95.8%` recall (`91/95`) at `0.000%` FPR (`0/168`, `MCC +0.9673`, `LOD50 = 70.0%`) across 19 unseen cohorts (7 epithelial organs; `+85.7 pp` over bare RNA on unseen matched OSCC).
+  - **Pillar 23C (Single-Assay Bulk RNA-Seq Read-Level QC):** `46/46` (`100.0%`) diploid-clean recall across 5 organs (`90.2%` raw author labels) at `0/21` verified cancer PDO FPR and `35/35` published diploid VCF specificity.
+  - **Unseen 4-Biobank Paired 3D PDO ROI (NCI HCMI 2025, MSK Bladder/Prostate, Endometrial 2021; `n = 757`, `448` paired, 15 organs):** `100.0%` in-scope epithelial parental driver-dropout RRR (`3/3` caught, `0/367` FPR, Fisher `p = 1.19e-7`, beating `100%` of `1,000` random drops across 4/4 cohorts and 15/15 organs; `49.7%` RRR, `p = 1.34e-6` including out-of-scope melanoma/Wilms); standalone HCMI separates ultra-low-purity euploid models (`PURPLE` median `0.52` vs `1.00`, `p = 0.0029`; combined `p = 2.08e-4`, `0/419` high-purity FP).
+  - **Pre-WGS Pure-RNA PDAC & Anti-EGFR Drug-Hit Protection:** `3/3` (`100.0%`) normal PDAC organoids caught from RNA-seq alone at `0/80` (`0.000%`, `MCC +1.000`, `p = 1.09e-5`) exocrine PDAC FPR while preserving clinical RFS separation (`MW p = 0.0056`); `0/84` false drops across 3,773 published drug measurements and `+0.1107` to `+0.2203` anti-EGFR AUROC recovery under `15%-25%` unscreened overgrowth contamination.
+  - **Pillars 22A & 22B+C (Methylation + DNA-CNV):** Adult-GBM swaps `93.2%` (`82/88`) at `0/786` non-CNS FPR (`MCC +0.9616`); pure colon/GI PDO + DNA-CNV `93.9%` (`155/165`) at `0/33` adult cancer PDO FPR.
+
+Test the live 6-model Array-Free PDO benchmark directly via `curl` (in-memory scoring, zero retention):
+
+```bash
+curl -s -X POST https://cybergenic.im/api/pilot-eval \
+  -H "Content-Type: application/json" \
+  -d '{"mode":"pdo_arrayfree_sample"}'
+```

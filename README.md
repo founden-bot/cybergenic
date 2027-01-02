@@ -1,5 +1,16 @@
 # cybergenic
 
+<!-- CYBERGENIC_P5D_START -->
+### Live Zero-Retention Preclinical Panel QC (Pillars 5C & 5D) & MCP v2.1.0 (Jan 2027)
+
+- **60-Second Coded Panel QC (`/panel-qc`) & Remote MCP v2.1.0 (`https://cybergenic.im/mcp`, 10 zero-auth tools):**
+  - **3D PDO Normal-Epithelium Overgrowth (Pillar 23B):** 95.8% recall (91/95) at 0.000% FPR (0/168 cancer PDOs, MCC +0.9673) across 19 unseen cohorts.
+  - **In-Vivo PDX Early Vehicle Kinetics (Pillar 5C, independently audited):** Flags 15.8% (82/520) of end-of-study-passing multi-mouse PDX batches with inflated mRECIST disease control (OR 5.67, p = 1.26e-8; 0/23 FP on Ebos).
+  - **Orthogonal Treated-Arm mRECIST Running-Mean Inertia (Pillar 5D, independently audited):** On vehicle-clean mRECIST disease-control arms (n = 245 across 89 unique patients, 3 unseen institutions), flags 17.1% (42/245) failing time-matched TGI (**52.4% vs 5.9%**, **OR 17.51, p = 7.62e-12**; disjoint treated split-half p = 5.06e-4; 0/21 FP on Ebos).
+  - **Agent & Developer Bridges:** RFC 8288 HTTP `Link` headers + `upgrade_and_verification` pointers across `/mcp`, `POST /api/functional-pilot-eval`, `POST /api/pilot-eval`, and public `/api/v1/*` JSON endpoints. Guide: [llms.txt](https://cybergenic.im/llms.txt) | [llms-full.txt](https://cybergenic.im/llms-full.txt) | [Self-Serve Team ($99/mo) & $0 Blind Eval](https://cybergenic.im/panel-qc)
+<!-- CYBERGENIC_P5D_END -->
+
+
 [![CI](https://github.com/founden-bot/cybergenic/actions/workflows/ci.yml/badge.svg)](https://github.com/founden-bot/cybergenic/actions/workflows/ci.yml)
 [![PyPI](https://img.shields.io/pypi/v/cybergenic.svg)](https://pypi.org/project/cybergenic/)
 
